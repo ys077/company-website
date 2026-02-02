@@ -1,0 +1,279 @@
+/* Staggered Menu Styles */
+.staggered-menu-wrapper {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 0;
+    /* Collapsed initially so it doesn't block clicks */
+    z-index: 1000;
+    pointer-events: none;
+}
+
+.staggered-menu-wrapper.menu-open {
+    height: 100vh;
+    pointer-events: auto;
+}
+
+/* Header within the wrapper - replaces standard navbar */
+.staggered-menu-header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 2rem;
+    /* Match existing container padding roughly */
+    background: transparent;
+    /* Fixes the contrast issue - transparent background */
+    pointer-events: none;
+    /* Let clicks pass through to page content when menu closed */
+    z-index: 1020;
+    transition: all 0.3s ease;
+}
+
+/* Add background when scrolled */
+.staggered-menu-header.scrolled {
+    background-color: rgba(255, 253, 249, 0.95);
+    /* Light background for visibility */
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    pointer-events: auto;
+}
+
+.staggered-menu-header.scrolled .sm-toggle {
+    color: var(--color-neutral-900);
+}
+
+.staggered-menu-header>* {
+    pointer-events: auto;
+}
+
+.sm-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    font-family: var(--font-heading, sans-serif);
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--color-neutral-900, #333);
+    letter-spacing: -0.02em;
+}
+
+/* Adjust logo text color based on scroll state if needed */
+.staggered-menu-header:not(.scrolled) .sm-logo {
+    /* Depending on hero background, might need to be dark or light. 
+      The hero is light, so dark text is good. */
+    color: var(--color-neutral-900);
+}
+
+.sm-logo-img {
+    display: block;
+    height: 40px;
+    width: auto;
+    border-radius: 4px;
+}
+
+/* Toggle Button */
+.sm-toggle {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: var(--color-neutral-900);
+    font-family: var(--font-heading);
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1;
+    padding: 8px 12px;
+    border-radius: 20px;
+    transition: background 0.2s;
+}
+
+.sm-toggle:hover {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.sm-toggle-textWrap {
+    position: relative;
+    display: inline-block;
+    height: 1em;
+    overflow: hidden;
+    white-space: nowrap;
+    min-width: 2.5em;
+    /* Space for "Menu"/"Close" */
+    text-align: right;
+}
+
+.sm-toggle-textInner {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+}
+
+.sm-toggle-line {
+    display: block;
+    height: 1em;
+    line-height: 1;
+}
+
+.sm-icon {
+    position: relative;
+    width: 14px;
+    height: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sm-icon-line {
+    position: absolute;
+    background: currentColor;
+    border-radius: 2px;
+}
+
+.sm-icon-line-h {
+    width: 100%;
+    height: 2px;
+}
+
+.sm-icon-line-v {
+    width: 2px;
+    height: 100%;
+}
+
+/* Menu Panel */
+.staggered-menu-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: clamp(300px, 40vw, 500px);
+    height: 100vh;
+    background: #FFFDF9;
+    /* Match site bg */
+    display: flex;
+    flex-direction: column;
+    padding: 6rem 3rem 3rem 3rem;
+    overflow-y: auto;
+    z-index: 1010;
+    /* Hidden by GSAP initial state usually, but adding transform for fallback */
+    transform: translateX(100%);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.1);
+}
+
+.sm-prelayers {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: clamp(300px, 40vw, 500px);
+    pointer-events: none;
+    z-index: 1005;
+}
+
+.sm-prelayer {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    width: 100%;
+}
+
+.sm-panel-inner {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.sm-panel-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.sm-panel-itemWrap {
+    overflow: hidden;
+}
+
+.sm-panel-item {
+    position: relative;
+    display: inline-block;
+    color: var(--color-neutral-900);
+    font-family: var(--font-heading);
+    font-weight: 700;
+    font-size: 2.5rem;
+    line-height: 1.1;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.sm-panel-item:hover {
+    color: var(--color-primary);
+    /* Terracotta */
+}
+
+/* Numbering */
+.sm-panel-list[data-numbering] {
+    counter-reset: smItem;
+}
+
+.sm-panel-itemLabel::before {
+    counter-increment: smItem;
+    content: counter(smItem, decimal-leading-zero);
+    font-size: 1rem;
+    font-weight: 400;
+    color: var(--color-primary);
+    margin-right: 1rem;
+    vertical-align: middle;
+    opacity: 0.7;
+}
+
+/* Socials */
+.sm-socials {
+    margin-top: auto;
+}
+
+.sm-socials-title {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--color-neutral-500);
+    margin-bottom: 1rem;
+}
+
+.sm-socials-list {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 1.5rem;
+}
+
+.sm-socials-link {
+    color: var(--color-neutral-900);
+    font-size: 1rem;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.sm-socials-link:hover {
+    color: var(--color-primary);
+}
+
+@media (max-width: 640px) {
+
+    .staggered-menu-panel,
+    .sm-prelayers {
+        width: 100%;
+    }
+}
