@@ -1,22 +1,33 @@
 /* ============================================
-   SERVICES PAGE STYLES
+   SERVICES PAGE STYLES - Clean, Human
    ============================================ */
 
 .services-hero {
-    padding-top: 160px;
+    padding-top: 140px;
     padding-bottom: var(--space-16);
-    background: var(--gradient-hero);
+    background-color: var(--color-neutral-50);
 }
 
 .services-hero-content {
-    max-width: 800px;
+    max-width: 700px;
     text-align: center;
     margin: 0 auto;
 }
 
+.services-hero-content .page-hero-title {
+    font-size: var(--text-4xl);
+    letter-spacing: -0.02em;
+}
+
+.services-hero-content .page-hero-subtitle {
+    font-size: var(--text-lg);
+    color: var(--color-neutral-600);
+    line-height: var(--leading-relaxed);
+}
+
 /* Services List */
 .services-list {
-    background-color: var(--color-neutral-50);
+    background-color: #FFFFFF;
 }
 
 .service-detail {
@@ -24,7 +35,7 @@
     grid-template-columns: 1fr 1fr;
     gap: var(--space-16);
     align-items: center;
-    padding: var(--space-16) 0;
+    padding: var(--space-20) 0;
     border-bottom: 1px solid var(--color-neutral-200);
 }
 
@@ -32,7 +43,7 @@
     direction: rtl;
 }
 
-.service-detail:nth-child(even)>* {
+.service-detail:nth-child(even) > * {
     direction: ltr;
 }
 
@@ -41,29 +52,29 @@
 }
 
 .service-detail-content {
-    max-width: 500px;
+    max-width: 480px;
 }
 
 .service-detail-icon {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 80px;
-    height: 80px;
-    background: var(--gradient-primary);
-    border-radius: var(--radius-xl);
-    color: var(--color-neutral-50);
+    width: 56px;
+    height: 56px;
+    background-color: var(--color-neutral-100);
+    color: var(--color-primary);
     margin-bottom: var(--space-6);
 }
 
 .service-detail-icon svg {
-    width: 40px;
-    height: 40px;
+    width: 28px;
+    height: 28px;
 }
 
 .service-detail-title {
     font-size: var(--text-2xl);
     margin-bottom: var(--space-4);
+    letter-spacing: -0.01em;
 }
 
 .service-detail-text {
@@ -74,7 +85,7 @@
 
 .service-features {
     list-style: none;
-    margin-bottom: var(--space-6);
+    margin-bottom: var(--space-8);
 }
 
 .service-features li {
@@ -83,14 +94,15 @@
     gap: var(--space-3);
     margin-bottom: var(--space-3);
     color: var(--color-neutral-700);
+    font-size: var(--text-sm);
 }
 
 .service-features li svg {
     flex-shrink: 0;
-    width: 20px;
-    height: 20px;
-    color: var(--color-secondary);
-    margin-top: 2px;
+    width: 16px;
+    height: 16px;
+    color: var(--color-primary);
+    margin-top: 3px;
 }
 
 .service-detail-visual {
@@ -101,14 +113,12 @@
 
 .service-image {
     width: 100%;
-    max-width: 450px;
-    border-radius: var(--radius-2xl);
-    box-shadow: var(--shadow-xl);
+    max-width: 420px;
 }
 
 /* Process */
 .process-section {
-    background-color: var(--color-neutral-100);
+    background-color: var(--color-neutral-50);
 }
 
 .process-grid {
@@ -119,9 +129,9 @@
 
 .process-step {
     text-align: center;
-    padding: var(--space-6);
-    background-color: var(--color-neutral-50);
-    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+    background-color: #FFFFFF;
+    border: 1px solid var(--color-neutral-200);
     position: relative;
 }
 
@@ -129,19 +139,18 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 48px;
-    height: 48px;
-    margin: 0 auto var(--space-4);
-    background: var(--gradient-primary);
-    border-radius: var(--radius-full);
-    color: var(--color-neutral-50);
+    width: 40px;
+    height: 40px;
+    margin: 0 auto var(--space-5);
+    background-color: var(--color-primary);
+    color: #FFFFFF;
     font-family: var(--font-heading);
     font-weight: var(--font-bold);
-    font-size: var(--text-lg);
+    font-size: var(--text-base);
 }
 
 .process-step-title {
-    font-size: var(--text-lg);
+    font-size: var(--text-base);
     margin-bottom: var(--space-2);
 }
 
@@ -149,11 +158,13 @@
     font-size: var(--text-sm);
     color: var(--color-neutral-600);
     margin-bottom: 0;
+    line-height: var(--leading-relaxed);
 }
 
 @media (max-width: 1023px) {
     .service-detail {
         grid-template-columns: 1fr;
+        padding: var(--space-12) 0;
     }
 
     .service-detail:nth-child(even) {
@@ -162,6 +173,10 @@
 
     .process-grid {
         grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .service-detail-visual {
+        order: -1;
     }
 }
 

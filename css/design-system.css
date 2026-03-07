@@ -1,67 +1,68 @@
 /* ============================================
-   DESIGN SYSTEM - Mineral Earth Theme
-   IT Services Company Website
+   DESIGN SYSTEM - Human-Crafted Aesthetic
+   BASIXERA - IT Services Company Website
+   Minimal, Warm, Authentic
    ============================================ */
 
 /* ----------------------------------------
    CSS CUSTOM PROPERTIES (Design Tokens)
    ---------------------------------------- */
 :root {
-  /* Primary Colors - Terracotta Family */
-  --color-primary: #C4654A;
-  --color-primary-light: #E8A090;
-  --color-primary-dark: #8B4332;
-  --color-primary-hover: #D4755A;
+  /* Primary Colors - Deep Forest Green (human, organic) */
+  --color-primary: #2D5A4A;
+  --color-primary-light: #4A7A68;
+  --color-primary-dark: #1A3D31;
+  --color-primary-hover: #3A6858;
   
-  /* Secondary Colors - Sage Family */
-  --color-secondary: #7A8B6E;
-  --color-secondary-light: #A4B396;
-  --color-secondary-dark: #5A6B4E;
+  /* Secondary Colors - Warm Sand */
+  --color-secondary: #D4C5B0;
+  --color-secondary-light: #E8DFD0;
+  --color-secondary-dark: #B8A890;
   
-  /* Accent Colors - Deep Teal */
-  --color-accent: #3D6B6B;
-  --color-accent-light: #5A8A8A;
-  --color-accent-dark: #2D5555;
+  /* Accent Colors - Warm Terracotta */
+  --color-accent: #C4825A;
+  --color-accent-light: #D9A07A;
+  --color-accent-dark: #A66840;
   
-  /* Neutral Colors - Warm Stone */
-  --color-neutral-900: #2D2D2D;
-  --color-neutral-800: #3D3D3D;
-  --color-neutral-700: #5A5A5A;
-  --color-neutral-600: #6A6A6A;
-  --color-neutral-500: #7A7A7A;
-  --color-neutral-400: #9A9A9A;
-  --color-neutral-300: #BABABA;
-  --color-neutral-200: #DADAD8;
-  --color-neutral-100: #F7F5F2;
-  --color-neutral-50: #FFFDF9;
+  /* Neutral Colors - Warm Tones */
+  --color-neutral-900: #1F1F1D;
+  --color-neutral-800: #2F2F2C;
+  --color-neutral-700: #4A4A46;
+  --color-neutral-600: #666662;
+  --color-neutral-500: #8A8A85;
+  --color-neutral-400: #ACACAA;
+  --color-neutral-300: #D0D0CD;
+  --color-neutral-200: #E8E8E5;
+  --color-neutral-100: #F5F5F2;
+  --color-neutral-50: #FAFAF8;
   
   /* Semantic Colors */
-  --color-success: #5A8B6E;
+  --color-success: #4A7A5A;
   --color-warning: #C4954A;
-  --color-error: #C45A5A;
+  --color-error: #B85450;
   --color-info: #5A7A8B;
   
-  /* Gradients */
-  --gradient-primary: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
-  --gradient-secondary: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-accent) 100%);
-  --gradient-hero: linear-gradient(160deg, var(--color-neutral-50) 0%, var(--color-neutral-100) 50%, var(--color-secondary-light) 100%);
-  --gradient-card: linear-gradient(180deg, var(--color-neutral-50) 0%, var(--color-neutral-100) 100%);
-  --gradient-overlay: linear-gradient(180deg, rgba(45, 45, 45, 0) 0%, rgba(45, 45, 45, 0.9) 100%);
+  /* NO GRADIENTS - Solid colors only for human feel */
+  --gradient-primary: #2D5A4A;
+  --gradient-secondary: #D4C5B0;
+  --gradient-hero: #FAFAF8;
+  --gradient-card: #FFFFFF;
+  --gradient-overlay: rgba(31, 31, 29, 0.85);
   
-  /* Typography */
-  --font-heading: 'Outfit', system-ui, sans-serif;
-  --font-body: 'Inter', system-ui, sans-serif;
+  /* Typography - Classic, readable fonts */
+  --font-heading: 'Outfit', Georgia, serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   
-  /* Font Sizes - Fluid Typography */
-  --text-xs: clamp(0.75rem, 0.7rem + 0.25vw, 0.875rem);
-  --text-sm: clamp(0.875rem, 0.8rem + 0.375vw, 1rem);
-  --text-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
-  --text-lg: clamp(1.125rem, 1rem + 0.625vw, 1.25rem);
-  --text-xl: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
-  --text-2xl: clamp(1.5rem, 1.25rem + 1.25vw, 2rem);
-  --text-3xl: clamp(1.875rem, 1.5rem + 1.875vw, 2.5rem);
-  --text-4xl: clamp(2.25rem, 1.75rem + 2.5vw, 3.5rem);
-  --text-5xl: clamp(3rem, 2rem + 5vw, 5rem);
+  /* Font Sizes - Slightly larger for readability */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --text-4xl: 3rem;
+  --text-5xl: 3.75rem;
   
   /* Font Weights */
   --font-light: 300;
@@ -70,11 +71,11 @@
   --font-semibold: 600;
   --font-bold: 700;
   
-  /* Line Heights */
-  --leading-tight: 1.2;
-  --leading-snug: 1.375;
-  --leading-normal: 1.5;
-  --leading-relaxed: 1.625;
+  /* Line Heights - Generous for readability */
+  --leading-tight: 1.25;
+  --leading-snug: 1.4;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
   --leading-loose: 2;
   
   /* Spacing Scale */
@@ -92,29 +93,29 @@
   --space-24: 6rem;
   --space-32: 8rem;
   
-  /* Border Radius */
-  --radius-sm: 0.375rem;
-  --radius-md: 0.5rem;
-  --radius-lg: 0.75rem;
-  --radius-xl: 1rem;
-  --radius-2xl: 1.5rem;
+  /* Border Radius - Subtle, not overly rounded */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.375rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
   --radius-full: 9999px;
   
-  /* Shadows */
-  --shadow-sm: 0 1px 2px rgba(45, 45, 45, 0.05);
-  --shadow-md: 0 4px 6px -1px rgba(45, 45, 45, 0.08), 0 2px 4px -1px rgba(45, 45, 45, 0.04);
-  --shadow-lg: 0 10px 15px -3px rgba(45, 45, 45, 0.1), 0 4px 6px -2px rgba(45, 45, 45, 0.05);
-  --shadow-xl: 0 20px 25px -5px rgba(45, 45, 45, 0.1), 0 10px 10px -5px rgba(45, 45, 45, 0.04);
-  --shadow-2xl: 0 25px 50px -12px rgba(45, 45, 45, 0.25);
-  --shadow-inner: inset 0 2px 4px 0 rgba(45, 45, 45, 0.06);
-  --shadow-primary: 0 4px 14px rgba(196, 101, 74, 0.3);
-  --shadow-card: 0 4px 20px rgba(45, 45, 45, 0.08);
+  /* Shadows - Subtle, natural */
+  --shadow-sm: 0 1px 2px rgba(31, 31, 29, 0.04);
+  --shadow-md: 0 2px 8px rgba(31, 31, 29, 0.06);
+  --shadow-lg: 0 4px 16px rgba(31, 31, 29, 0.08);
+  --shadow-xl: 0 8px 24px rgba(31, 31, 29, 0.1);
+  --shadow-2xl: 0 12px 40px rgba(31, 31, 29, 0.12);
+  --shadow-inner: inset 0 1px 2px rgba(31, 31, 29, 0.04);
+  --shadow-primary: 0 4px 12px rgba(45, 90, 74, 0.15);
+  --shadow-card: 0 2px 12px rgba(31, 31, 29, 0.06);
   
-  /* Transitions */
-  --transition-fast: 150ms ease;
-  --transition-base: 250ms ease;
-  --transition-slow: 350ms ease;
-  --transition-slower: 500ms ease;
+  /* Transitions - Slightly slower for organic feel */
+  --transition-fast: 200ms ease;
+  --transition-base: 300ms ease;
+  --transition-slow: 400ms ease;
+  --transition-slower: 600ms ease;
   
   /* Z-Index Scale */
   --z-dropdown: 100;
@@ -129,8 +130,8 @@
   --container-sm: 640px;
   --container-md: 768px;
   --container-lg: 1024px;
-  --container-xl: 1280px;
-  --container-2xl: 1440px;
+  --container-xl: 1200px;
+  --container-2xl: 1400px;
 }
 
 /* ----------------------------------------
@@ -163,7 +164,7 @@ body {
 }
 
 /* ----------------------------------------
-   TYPOGRAPHY
+   TYPOGRAPHY - Clean, Human
    ---------------------------------------- */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-heading);
@@ -171,17 +172,18 @@ h1, h2, h3, h4, h5, h6 {
   line-height: var(--leading-tight);
   color: var(--color-neutral-900);
   margin-bottom: var(--space-4);
+  letter-spacing: -0.01em;
 }
 
 h1 {
   font-size: var(--text-5xl);
   font-weight: var(--font-bold);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.025em;
 }
 
 h2 {
   font-size: var(--text-4xl);
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
 }
 
 h3 {
@@ -203,6 +205,7 @@ h6 {
 p {
   margin-bottom: var(--space-4);
   color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
 }
 
 .lead {
@@ -220,7 +223,7 @@ p {
 }
 
 .text-muted {
-  color: var(--color-neutral-400);
+  color: var(--color-neutral-500);
 }
 
 .text-primary {
@@ -236,18 +239,18 @@ p {
 }
 
 a {
-  color: var(--color-accent);
+  color: var(--color-primary);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
 
 a:hover {
-  color: var(--color-accent-light);
+  color: var(--color-primary-dark);
 }
 
 strong {
   font-weight: var(--font-semibold);
-  color: var(--color-neutral-900);
+  color: var(--color-neutral-800);
 }
 
 /* ----------------------------------------
@@ -271,8 +274,8 @@ strong {
 }
 
 .section {
-  padding-top: var(--space-20);
-  padding-bottom: var(--space-20);
+  padding-top: var(--space-24);
+  padding-bottom: var(--space-24);
 }
 
 .section-sm {
@@ -376,12 +379,12 @@ strong {
 .p-8 { padding: var(--space-8); }
 
 /* Background Utilities */
-.bg-white { background-color: var(--color-neutral-50); }
+.bg-white { background-color: #FFFFFF; }
 .bg-cream { background-color: var(--color-neutral-100); }
 .bg-primary { background-color: var(--color-primary); }
 .bg-secondary { background-color: var(--color-secondary); }
 .bg-accent { background-color: var(--color-accent); }
-.bg-gradient-hero { background: var(--gradient-hero); }
+.bg-gradient-hero { background-color: var(--color-neutral-50); }
 
 /* Visibility */
 .sr-only {
@@ -406,13 +409,21 @@ strong {
   }
   
   .section {
-    padding-top: var(--space-12);
-    padding-bottom: var(--space-12);
+    padding-top: var(--space-16);
+    padding-bottom: var(--space-16);
   }
   
   .section-lg {
-    padding-top: var(--space-16);
-    padding-bottom: var(--space-16);
+    padding-top: var(--space-20);
+    padding-bottom: var(--space-20);
+  }
+  
+  h1 {
+    font-size: var(--text-3xl);
+  }
+  
+  h2 {
+    font-size: var(--text-2xl);
   }
 }
 
@@ -421,22 +432,22 @@ strong {
    ---------------------------------------- */
 :focus-visible {
   outline: 2px solid var(--color-primary);
-  outline-offset: 2px;
+  outline-offset: 3px;
 }
 
 /* ----------------------------------------
    SELECTION
    ---------------------------------------- */
 ::selection {
-  background-color: var(--color-primary-light);
+  background-color: var(--color-secondary);
   color: var(--color-neutral-900);
 }
 
 /* ----------------------------------------
-   SCROLLBAR (Webkit)
+   SCROLLBAR (Webkit) - Minimal
    ---------------------------------------- */
 ::-webkit-scrollbar {
-  width: 10px;
+  width: 8px;
 }
 
 ::-webkit-scrollbar-track {
@@ -450,4 +461,30 @@ strong {
 
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-neutral-400);
+}
+
+/* ----------------------------------------
+   UNDERLINE LINK STYLE - Human Touch
+   ---------------------------------------- */
+.link-underline {
+  position: relative;
+  text-decoration: none;
+}
+
+.link-underline::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform var(--transition-base);
+}
+
+.link-underline:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
 }
