@@ -1,0 +1,169 @@
+/* ============================================
+   CASE STUDY PAGE STYLES
+   ============================================ */
+
+.case-study-hero {
+  padding-top: 140px;
+  padding-bottom: var(--space-12);
+  background: var(--gradient-hero);
+  text-align: center;
+  border-bottom: 1px solid var(--color-neutral-200);
+}
+
+.case-study-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-16) var(--space-4);
+}
+
+.cs-section {
+  margin-bottom: var(--space-16);
+}
+
+.cs-section-title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-6);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.cs-section-title::before {
+  content: "";
+  display: block;
+  width: 24px;
+  height: 4px;
+  background-color: var(--color-primary);
+  border-radius: var(--radius-full);
+}
+
+.cs-text {
+  font-size: var(--text-lg);
+  color: var(--color-neutral-700);
+  line-height: 1.7;
+  margin-bottom: var(--space-4);
+}
+
+/* Feature Grid */
+.cs-feature-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-6);
+  margin-top: var(--space-8);
+}
+
+.cs-feature-card {
+  background-color: var(--color-neutral-50);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+}
+
+.cs-feature-card h4 {
+  font-size: var(--text-lg);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-2);
+}
+
+.cs-feature-card p {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-600);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Tech Stack */
+.cs-tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.cs-tech-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-6);
+  background-color: var(--color-neutral-100);
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-full);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-800);
+}
+
+/* Process Timeline */
+.cs-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  border-left: 2px solid var(--color-neutral-200);
+  padding-left: var(--space-8);
+  margin-left: var(--space-4);
+}
+
+.cs-timeline-step {
+  position: relative;
+}
+
+.cs-timeline-step::before {
+  content: "";
+  position: absolute;
+  left: calc(-2rem - 9px);
+  top: 4px;
+  width: 16px;
+  height: 16px;
+  background-color: var(--color-white);
+  border: 4px solid var(--color-primary);
+  border-radius: 50%;
+}
+
+.cs-timeline-step h4 {
+  font-size: var(--text-xl);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-2);
+}
+
+.cs-timeline-step p {
+  font-size: var(--text-base);
+  color: var(--color-neutral-600);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Impact Metrics */
+.cs-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-6);
+  margin-top: var(--space-8);
+}
+
+.cs-impact-card {
+  background-color: var(--color-primary-light);
+  border-radius: var(--radius-lg);
+  padding: var(--space-8);
+  text-align: center;
+}
+
+.cs-impact-value {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: var(--font-bold);
+  color: var(--color-primary-dark);
+  margin-bottom: var(--space-2);
+}
+
+.cs-impact-label {
+  font-size: var(--text-base);
+  color: var(--color-primary-dark);
+  font-weight: var(--font-medium);
+}
+
+@media (max-width: 768px) {
+  .cs-feature-grid, .cs-impact-grid {
+    grid-template-columns: 1fr;
+  }
+}

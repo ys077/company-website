@@ -1,308 +1,411 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Explore BASIXERA's portfolio - see how we've helped businesses transform with our technology solutions.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Explore BASIXERA's portfolio - see how we've helped businesses transform with our technology solutions."
+    />
     <title>Portfolio | BASIXERA</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/design-system.css">
-    <link rel="stylesheet" href="css/components.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/pages/portfolio.css">
-</head>
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/design-system.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/pages/portfolio.css" />
+  </head>
 
-<body>
+  <body>
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="navbar-container">
-            <a href="index.html" class="navbar-logo">
-                <img src="images/logo.jpg" alt="BASIXERA Logo">
-                <div class="brand-text">
-                    <span class="brand-name">BASIXERA</span>
-                    <span class="brand-tagline">Logic Over Panic</span>
-                </div>
-            </a>
-            <button class="navbar-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-            <div class="navbar-menu">
-                <ul class="navbar-nav">
-                    <li><a href="index.html" class="navbar-link">Home</a></li>
-                    <li><a href="about.html" class="navbar-link">About</a></li>
-                    <li><a href="services.html" class="navbar-link">Services</a></li>
-                    <li><a href="technologies.html" class="navbar-link">Technologies</a></li>
-                    <li><a href="portfolio.html" class="navbar-link active">Portfolio</a></li>
-                    <li><a href="why-choose-us.html" class="navbar-link">Why Us</a></li>
-                    <li><a href="blog.html" class="navbar-link">Blog</a></li>
-                    <li><a href="contact.html" class="navbar-link">Contact</a></li>
-                </ul>
-            </div>
+      <div class="navbar-container">
+        <a href="index.html" class="navbar-logo">
+          <img src="images/logo.jpg" alt="BASIXERA Logo" />
+          <div class="brand-text">
+            <span class="brand-name">BASIXERA</span>
+            <span class="brand-tagline">Logic Over Panic</span>
+          </div>
+        </a>
+        <button class="navbar-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="navbar-menu">
+          <ul class="navbar-nav">
+            <li><a href="index.html" class="navbar-link">Home</a></li>
+
+            <!-- Company Dropdown -->
+            <li class="navbar-item dropdown">
+              <button class="navbar-link dropdown-toggle">Company</button>
+              <div class="dropdown-menu">
+                <a href="about.html" class="dropdown-item">About</a>
+                <a href="why-choose-us.html" class="dropdown-item">Why Us</a>
+                <a href="team.html" class="dropdown-item">Our Team</a>
+              </div>
+            </li>
+
+            <!-- Services Dropdown -->
+            <li class="navbar-item dropdown">
+              <button class="navbar-link dropdown-toggle">Services</button>
+              <div class="dropdown-menu">
+                <a href="services.html" class="dropdown-item">IT Services</a>
+                <a href="technologies.html" class="dropdown-item">Emerging Technologies</a>
+              </div>
+            </li>
+
+            <li><a href="technologies.html" class="navbar-link">Technologies</a></li>
+            <li><a href="portfolio.html" class="navbar-link active">Portfolio</a></li>
+
+            <!-- Learning Dropdown -->
+            <li class="navbar-item dropdown">
+              <button class="navbar-link dropdown-toggle">Learning</button>
+              <div class="dropdown-menu">
+                <a href="learning-hub.html#workshops" class="dropdown-item">Workshops</a>
+                <a href="learning-hub.html#online-courses" class="dropdown-item">Courses</a>
+                <a href="internship.html" class="dropdown-item">Internships</a>
+              </div>
+            </li>
+
+            <li><a href="blog.html" class="navbar-link">Blog</a></li>
+            <li><a href="contact.html" class="navbar-link">Contact</a></li>
+          </ul>
         </div>
+      </div>
     </nav>
 
     <section class="portfolio-hero">
-        <div class="container">
-            <div class="animate-on-scroll">
-                <span class="section-label">Our Capabilities</span>
-                <h1 class="page-hero-title">Solutions We Can Build</h1>
-                <p class="page-hero-subtitle">Discover the types of innovative systems we can develop for your
-                    organization.</p>
-            </div>
+      <div class="container">
+        <div class="animate-on-scroll">
+          <span class="section-label">Our Capabilities</span>
+          <h1 class="page-hero-title">Solutions We Can Build</h1>
+          <p class="page-hero-subtitle">
+            Discover the types of innovative systems we can develop for your
+            organization.
+          </p>
         </div>
+      </div>
     </section>
 
     <section class="portfolio-section section">
-        <div class="container">
-            <div class="portfolio-grid">
-                <article class="portfolio-item animate-on-scroll delay-1">
-                    <div class="portfolio-item-image">
-                        <img src="images/portfolio-fintech-3d.png" alt="Fintech Capability - Financial Analytics"
-                            class="hover-scale">
-                    </div>
-                    <div class="portfolio-item-content">
-                        <span class="portfolio-item-category">Fintech Capability</span>
-                        <h3 class="portfolio-item-title">Financial Analytics Concepts</h3>
-                        <p class="portfolio-item-text">We can build real-time analytics platforms for financial
-                            institutions with AI-powered insights.</p>
-                        <div class="portfolio-item-stats">
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Real-Time</div>
-                                <div class="portfolio-stat-label">Data Processing</div>
-                            </div>
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Secure</div>
-                                <div class="portfolio-stat-label">Architecture</div>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="portfolio-item animate-on-scroll delay-2">
-                    <div class="portfolio-item-image">
-                        <img src="images/portfolio-health-3d.png" alt="Healthcare Solutions - Patient Management"
-                            class="hover-scale">
-                    </div>
-                    <div class="portfolio-item-content">
-                        <span class="portfolio-item-category">Healthcare Solutions</span>
-                        <h3 class="portfolio-item-title">Patient Management Systems</h3>
-                        <p class="portfolio-item-text">Integrated patient management capabilities to connect healthcare
-                            facilities seamlessly.</p>
-                        <div class="portfolio-item-stats">
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">HIPAA</div>
-                                <div class="portfolio-stat-label">Compliant Design</div>
-                            </div>
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Scalable</div>
-                                <div class="portfolio-stat-label">Infrastructure</div>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="portfolio-item animate-on-scroll delay-3">
-                    <div class="portfolio-item-image">
-                        <img src="images/portfolio-iot-3d.png" alt="IoT Integration - Smart Monitoring"
-                            class="hover-scale">
-                    </div>
-                    <div class="portfolio-item-content">
-                        <span class="portfolio-item-category">IoT Integration</span>
-                        <h3 class="portfolio-item-title">Smart Monitoring Solutions</h3>
-                        <p class="portfolio-item-text">Smart environmental monitoring concepts for sustainable
-                            manufacturing.</p>
-                        <div class="portfolio-item-stats">
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Smart</div>
-                                <div class="portfolio-stat-label">Sensors</div>
-                            </div>
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Cloud</div>
-                                <div class="portfolio-stat-label">Connectivity</div>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="portfolio-item animate-on-scroll delay-4">
-                    <div class="portfolio-item-image">
-                        <img src="images/portfolio-retail-3d.png" alt="E-commerce - Retail Optimization"
-                            class="hover-scale">
-                    </div>
-                    <div class="portfolio-item-content">
-                        <span class="portfolio-item-category">E-commerce</span>
-                        <h3 class="portfolio-item-title">Retail Optimization Platforms</h3>
-                        <p class="portfolio-item-text">AI-powered inventory and sales optimization concepts for retail
-                            chains.
-                        </p>
-                        <div class="portfolio-item-stats">
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">AI</div>
-                                <div class="portfolio-stat-label">Driven</div>
-                            </div>
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Multi</div>
-                                <div class="portfolio-stat-label">Channel</div>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="portfolio-item animate-on-scroll delay-5">
-                    <div class="portfolio-item-image">
-                        <img src="images/portfolio-logistics-3d.png" alt="Logistics - Fleet Management"
-                            class="hover-scale">
-                    </div>
-                    <div class="portfolio-item-content">
-                        <span class="portfolio-item-category">Logistics</span>
-                        <h3 class="portfolio-item-title">Fleet Management Systems</h3>
-                        <p class="portfolio-item-text">Real-time fleet management and route optimization concepts.</p>
-                        <div class="portfolio-item-stats">
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Route</div>
-                                <div class="portfolio-stat-label">Optimization</div>
-                            </div>
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Live</div>
-                                <div class="portfolio-stat-label">Tracking</div>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="portfolio-item animate-on-scroll delay-6">
-                    <div class="portfolio-item-image">
-                        <img src="images/portfolio-edtech-3d.png" alt="EdTech - Learning Systems" class="hover-scale">
-                    </div>
-                    <div class="portfolio-item-content">
-                        <span class="portfolio-item-category">EdTech</span>
-                        <h3 class="portfolio-item-title">Learning Management Systems</h3>
-                        <p class="portfolio-item-text">Comprehensive learning management system concepts for
-                            universities.</p>
-                        <div class="portfolio-item-stats">
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Interactive</div>
-                                <div class="portfolio-stat-label">Learning</div>
-                            </div>
-                            <div class="portfolio-stat">
-                                <div class="portfolio-stat-value">Cloud</div>
-                                <div class="portfolio-stat-label">Based</div>
-                            </div>
-                        </div>
-                    </div>
-                </article>
+      <div class="container">
+        <div class="case-panels-container">
+          <!-- Healthcare Panel -->
+          <article class="case-panel animate-on-scroll delay-1">
+            <div class="case-panel-accent-line"></div>
+            <div class="case-panel-header">
+              <div class="case-panel-meta">
+                <span class="case-industry-tag">Healthcare</span>
+              </div>
+              <div class="case-panel-title-wrapper">
+                <h3 class="case-panel-title">Patient Management Systems</h3>
+                <p class="case-panel-desc">Integrated patient management capabilities to connect healthcare facilities seamlessly.</p>
+              </div>
             </div>
+            <div class="case-panel-expanded">
+              <div class="case-panel-details">
+                <div class="case-detail-column">
+                  <h4>Key Features</h4>
+                  <ul>
+                    <li>HIPAA Compliant Design</li>
+                    <li>Scalable Cloud Infrastructure</li>
+                    <li>Real-time Data Sync across Devices</li>
+                  </ul>
+                </div>
+                <div class="case-detail-column">
+                  <h4>Technology Stack</h4>
+                  <div class="tech-tags">
+                    <span>React</span>
+                    <span>Node.js</span>
+                    <span>PostgreSQL</span>
+                    <span>AWS</span>
+                  </div>
+                </div>
+              </div>
+              <div class="case-panel-footer">
+                <p class="case-impact"><strong>Impact:</strong> Reduced patient wait times by 40% and improved data accuracy across 5 major hospitals.</p>
+                <a href="case-study-patient-management.html" class="btn btn-primary">View Case Study</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Transportation Panel -->
+          <article class="case-panel animate-on-scroll delay-2">
+            <div class="case-panel-accent-line"></div>
+            <div class="case-panel-header">
+              <div class="case-panel-meta">
+                <span class="case-industry-tag">Transportation & Logistics</span>
+              </div>
+              <div class="case-panel-title-wrapper">
+                <h3 class="case-panel-title">Real Bus Tracking Systems</h3>
+                <p class="case-panel-desc">Real-time bus fleet tracking and route optimization with live GPS monitoring.</p>
+              </div>
+            </div>
+            <div class="case-panel-expanded">
+              <div class="case-panel-details">
+                <div class="case-detail-column">
+                  <h4>Key Features</h4>
+                  <ul>
+                    <li>Dynamic Route Optimization</li>
+                    <li>Live GPS Tracking & Analytics</li>
+                    <li>Passenger Flow Management</li>
+                  </ul>
+                </div>
+                <div class="case-detail-column">
+                  <h4>Technology Stack</h4>
+                  <div class="tech-tags">
+                    <span>Flutter</span>
+                    <span>Go</span>
+                    <span>WebSockets</span>
+                    <span>Google Maps API</span>
+                  </div>
+                </div>
+              </div>
+              <div class="case-panel-footer">
+                <p class="case-impact"><strong>Impact:</strong> Increased fleet efficiency by 25% and boosted passenger satisfaction through accurate ETAs.</p>
+                <a href="#" class="btn btn-primary">View Case Study</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- EdTech Panel -->
+          <article class="case-panel animate-on-scroll delay-3">
+            <div class="case-panel-accent-line"></div>
+            <div class="case-panel-header">
+              <div class="case-panel-meta">
+                <span class="case-industry-tag">EdTech</span>
+              </div>
+              <div class="case-panel-title-wrapper">
+                <h3 class="case-panel-title">Learning Management Systems</h3>
+                <p class="case-panel-desc">Comprehensive learning management system concepts for modern universities.</p>
+              </div>
+            </div>
+            <div class="case-panel-expanded">
+              <div class="case-panel-details">
+                <div class="case-detail-column">
+                  <h4>Key Features</h4>
+                  <ul>
+                    <li>Interactive Virtual Classrooms</li>
+                    <li>Automated Assessment Grading</li>
+                    <li>Student Engagement Analytics</li>
+                  </ul>
+                </div>
+                <div class="case-detail-column">
+                  <h4>Technology Stack</h4>
+                  <div class="tech-tags">
+                    <span>Next.js</span>
+                    <span>Python</span>
+                    <span>MongoDB</span>
+                    <span>WebRTC</span>
+                  </div>
+                </div>
+              </div>
+              <div class="case-panel-footer">
+                <p class="case-impact"><strong>Impact:</strong> Facilitated seamless remote learning for over 10,000 students with 99.9% uptime.</p>
+                <a href="#" class="btn btn-primary">View Case Study</a>
+              </div>
+            </div>
+          </article>
         </div>
+      </div>
     </section>
 
     <section class="cta-section section">
-        <div class="container">
-            <div class="animate-on-scroll">
-                <h2 class="cta-title">Let's Create Your Success Story</h2>
-                <p class="cta-description">Ready to join our portfolio of successful projects?</p>
-                <div class="cta-buttons"><a href="contact.html" class="btn btn-white btn-lg">Start Your Project</a>
-                </div>
-            </div>
+      <div class="container">
+        <div class="animate-on-scroll">
+          <h2 class="cta-title">Let's Create Your Success Story</h2>
+          <p class="cta-description">
+            Ready to join our portfolio of successful projects?
+          </p>
+          <div class="cta-buttons">
+            <a href="contact.html" class="btn btn-white btn-lg"
+              >Start Your Project</a
+            >
+          </div>
         </div>
+      </div>
     </section>
 
     <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <div class="footer-logo">
-                        <img src="images/logo.jpg" alt="BASIXERA Logo" style="height: 32px; border-radius: 4px;">
-                        BASIXERA
-                    </div>
-                    <p class="footer-description">BASIXERA - Logic Over Panic. Transforming businesses with intelligent
-                        solutions.</p>
-                    <div class="footer-social">
-                        <a href="https://facebook.com" class="footer-social-link" aria-label="Facebook" target="_blank">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-facebook">
-                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                            </svg>
-                        </a>
-                        <a href="https://linkedin.com" class="footer-social-link" aria-label="LinkedIn" target="_blank">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-linkedin">
-                                <path
-                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                                </path>
-                                <rect x="2" y="9" width="4" height="12"></rect>
-                                <circle cx="4" cy="4" r="2"></circle>
-                            </svg>
-                        </a>
-                        <a href="https://github.com" class="footer-social-link" aria-label="GitHub" target="_blank">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-github">
-                                <path
-                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                                </path>
-                            </svg>
-                        </a>
-                        <a href="https://instagram.com" class="footer-social-link" aria-label="Instagram"
-                            target="_blank">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-instagram">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                            </svg>
-                        </a>
-                    </div>
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <div class="footer-logo">
+                <img
+                  src="images/logo.jpg"
+                  alt="BASIXERA Logo"
+                  style="height: 32px; border-radius: 4px"
+                />
+                BASIXERA
+              </div>
+              <p class="footer-description">
+                BASIXERA - Logic Over Panic. Transforming businesses with
+                intelligent solutions.
+              </p>
+              <div class="footer-social">
+                <div style="display: flex; gap: 1rem">
+                  <a
+                    href="https://www.facebook.com/profile.php?id=61587101409568"
+                    class="footer-social-link"
+                    aria-label="Facebook"
+                    target="_blank"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                      ></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://www.instagram.com/basixera?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                    class="footer-social-link"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect
+                        x="2"
+                        y="2"
+                        width="20"
+                        height="20"
+                        rx="5"
+                        ry="5"
+                      ></rect>
+                      <path
+                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                      ></path>
+                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/basixera-private-limited/"
+                    class="footer-social-link"
+                    aria-label="LinkedIn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                      />
+                      <rect x="2" y="9" width="4" height="12" />
+                      <circle cx="4" cy="4" r="2" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/BASIXERA"
+                    class="footer-social-link"
+                    aria-label="GitHub"
+                    target="_blank"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                      />
+                    </svg>
+                  </a>
                 </div>
-                <div>
-                    <h4 class="footer-heading">Services</h4>
-                    <ul class="footer-links">
-                        <li><a href="services.html">All Services</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="footer-heading">Company</h4>
-                    <ul class="footer-links">
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Our Work</a></li>
-                        <li><a href="blog.html">Latest News</a></li>
-                        <li><a href="contact.html">Careers</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="footer-heading">Contact</h4>
-                    <ul class="footer-links">
-                        <li>
-                            <strong>Email:</strong><br>
-                            <a href="mailto:basixera12@gmail.com">basixera12@gmail.com</a>
-                        </li>
-                        <li>
-                            <strong>Phone:</strong><br>
-                            <a href="tel:+919025603385">+91 90256 03385</a>
-                        </li>
-                        <li>
-                            <strong>Address:</strong><br>
-                            72/96, Old Bazzar Street,<br>Tiruttani, Tiruvallur District, Tamil Nadu - 631209
-                        </li>
-                    </ul>
-                </div>
+              </div>
             </div>
-            <div class="footer-bottom">
-                <p class="footer-copyright">&copy; 2026 BASIXERA PRIVATE LIMITED COMPANY.</p>
+
+            <div>
+              <h4 class="footer-heading">Services</h4>
+              <ul class="footer-links">
+                <li>
+                  <a href="services.html#software">Software Development</a>
+                </li>
+                <li><a href="services.html#cloud">Cloud Solutions</a></li>
+                <li><a href="services.html#ai">AI & Machine Learning</a></li>
+                <li><a href="services.html#consulting">IT Consulting</a></li>
+              </ul>
             </div>
+
+            <div>
+              <h4 class="footer-heading">Company</h4>
+              <ul class="footer-links">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="portfolio.html">Our Work</a></li>
+                <li><a href="blog.html">Latest News</a></li>
+                <li><a href="contact.html">Careers</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer-heading">Contact</h4>
+              <ul class="footer-links">
+                <li>
+                  <strong>Email:</strong><br />
+                  <a href="mailto:basixera12@gmail.com">basixera12@gmail.com</a>
+                </li>
+                <li>
+                  <strong>Phone:</strong><br />
+                  <a href="tel:+919025603385">+91 90256 03385</a>
+                </li>
+                <li>
+                  <strong>Address:</strong><br />
+                  72/96, Old Bazzar Street,<br />Tiruttani, Tiruvallur District,
+                  Tamil Nadu - 631209
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p class="footer-copyright">
+              &copy; 2026 BASIXERA PRIVATE LIMITED COMPANY. All rights reserved.
+            </p>
+            <div class="footer-legal">
+              <a href="privacy-policy.html">Privacy Policy</a>
+              <a href="terms-of-service.html">Terms of Service</a>
+            </div>
+          </div>
         </div>
-    </footer>
+      </footer>
     <script src="js/splash-cursor.js"></script>
     <script src="js/path-animation.js"></script>
     <script src="js/constellation.js"></script>
     <script src="js/main.js"></script>
-</body>
-
+    <script src="js/navbar-dropdown.js"></script>
+  </body>
 </html>

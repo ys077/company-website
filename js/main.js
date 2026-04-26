@@ -7,32 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollAnimations();
   initMobileNav();
   initSmoothScroll();
-  initHeroTilt();
 });
-
-// Hero 3D Tilt Effect
-function initHeroTilt() {
-  const heroSection = document.querySelector('.hero');
-  const heroImage = document.querySelector('.hero-image');
-
-  if (!heroSection || !heroImage) return;
-
-  heroSection.addEventListener('mousemove', (e) => {
-    const { left, top, width, height } = heroSection.getBoundingClientRect();
-    const x = (e.clientX - left) / width;
-    const y = (e.clientY - top) / height;
-
-    // Calculate rotation (max 15deg)
-    const rotateX = (0.5 - y) * 30; // Positive when mouse is top
-    const rotateY = (x - 0.5) * 30; // Positive when mouse is right
-
-    heroImage.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.05)`;
-  });
-
-  heroSection.addEventListener('mouseleave', () => {
-    heroImage.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale(1)';
-  });
-}
 
 // Hero Path Animation
 function initHeroPathAnimation() {

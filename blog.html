@@ -1,261 +1,315 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Stay updated with the latest in technology, innovation, and digital transformation from BASIXERA experts.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Stay updated with the latest in technology, innovation, and digital transformation from BASIXERA experts."
+    />
     <title>Blog | BASIXERA</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/design-system.css">
-    <link rel="stylesheet" href="css/components.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/pages/blog.css">
-</head>
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/design-system.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/pages/blog.css" />
+  </head>
 
-<body>
+  <body>
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="navbar-container">
-            <a href="index.html" class="navbar-logo">
-                <img src="images/logo.jpg" alt="BASIXERA Logo">
-                <div class="brand-text">
-                    <span class="brand-name">BASIXERA</span>
-                    <span class="brand-tagline">Logic Over Panic</span>
-                </div>
-            </a>
-            <button class="navbar-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-            <div class="navbar-menu">
-                <ul class="navbar-nav">
-                    <li><a href="index.html" class="navbar-link">Home</a></li>
-                    <li><a href="about.html" class="navbar-link">About</a></li>
-                    <li><a href="services.html" class="navbar-link">Services</a></li>
-                    <li><a href="technologies.html" class="navbar-link">Technologies</a></li>
-                    <li><a href="portfolio.html" class="navbar-link">Portfolio</a></li>
-                    <li><a href="why-choose-us.html" class="navbar-link">Why Us</a></li>
-                    <li><a href="blog.html" class="navbar-link active">Blog</a></li>
-                    <li><a href="contact.html" class="navbar-link">Contact</a></li>
-                </ul>
-            </div>
+      <div class="navbar-container">
+        <a href="index.html" class="navbar-logo">
+          <img src="images/logo.jpg" alt="BASIXERA Logo" />
+          <div class="brand-text">
+            <span class="brand-name">BASIXERA</span>
+            <span class="brand-tagline">Logic Over Panic</span>
+          </div>
+        </a>
+        <button class="navbar-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="navbar-menu">
+          <ul class="navbar-nav">
+            <li><a href="index.html" class="navbar-link">Home</a></li>
+
+            <!-- Company Dropdown -->
+            <li class="navbar-item dropdown">
+              <button class="navbar-link dropdown-toggle">Company</button>
+              <div class="dropdown-menu">
+                <a href="about.html" class="dropdown-item">About</a>
+                <a href="why-choose-us.html" class="dropdown-item">Why Us</a>
+                <a href="team.html" class="dropdown-item">Our Team</a>
+              </div>
+            </li>
+
+            <!-- Services Dropdown -->
+            <li class="navbar-item dropdown">
+              <button class="navbar-link dropdown-toggle">Services</button>
+              <div class="dropdown-menu">
+                <a href="services.html" class="dropdown-item">IT Services</a>
+                <a href="technologies.html" class="dropdown-item">Emerging Technologies</a>
+              </div>
+            </li>
+
+            <li><a href="technologies.html" class="navbar-link">Technologies</a></li>
+            <li><a href="portfolio.html" class="navbar-link">Portfolio</a></li>
+
+            <!-- Learning Dropdown -->
+            <li class="navbar-item dropdown">
+              <button class="navbar-link dropdown-toggle">Learning</button>
+              <div class="dropdown-menu">
+                <a href="learning-hub.html#workshops" class="dropdown-item">Workshops</a>
+                <a href="learning-hub.html#online-courses" class="dropdown-item">Courses</a>
+                <a href="internship.html" class="dropdown-item">Internships</a>
+              </div>
+            </li>
+
+            <li><a href="blog.html" class="navbar-link active">Blog</a></li>
+            <li><a href="contact.html" class="navbar-link">Contact</a></li>
+          </ul>
         </div>
+      </div>
     </nav>
 
     <section class="blog-hero">
-        <div class="container">
-            <div class="animate-on-scroll">
-                <span class="section-label">Insights & Updates</span>
-                <h1 class="page-hero-title">The BASIXERA Blog</h1>
-                <p class="page-hero-subtitle">Expert insights on technology, innovation, and digital transformation.</p>
-            </div>
+      <div class="container">
+        <div class="animate-on-scroll">
+          <span class="section-label">Insights & Updates</span>
+          <h1 class="page-hero-title">The BASIXERA Blog</h1>
+          <p class="page-hero-subtitle">
+            Expert insights on technology, innovation, and digital
+            transformation.
+          </p>
         </div>
+      </div>
     </section>
 
-    <section class="blog-section section">
-        <div class="container">
-            <!-- Featured Post -->
-            <article class="blog-featured animate-on-scroll">
-                <div class="blog-featured-image">
-                    <img src="images/blog-featured-3d.png" alt="AI in Enterprise" class="hover-scale">
-                </div>
-                <div class="blog-featured-content">
-                    <span class="blog-featured-tag">Featured • AI & Machine Learning</span>
-                    <h2 class="blog-featured-title">The Future of AI in Enterprise: 2026 and Beyond</h2>
-                    <p class="blog-featured-excerpt">Explore how artificial intelligence is reshaping enterprise
-                        operations, from automated decision-making to predictive analytics that drive competitive
-                        advantage.</p>
-                    <div class="blog-featured-meta">
-                        <span>January 28, 2026</span>
-                        <span>•</span>
-                        <span>10 min read</span>
-                    </div>
-                    <a href="blog-post-ai-future.html" class="btn btn-outline"
-                        style="margin-top: var(--space-6); width: fit-content;">Read Full Article</a>
-                </div>
-            </article>
-
-            <div class="blog-grid">
-                <a href="blog-post-cloud-migration.html" class="blog-card animate-on-scroll delay-1"
-                    style="text-decoration: none; color: inherit; display: block;">
-                    <article>
-                        <div class="blog-card-image">
-                            <img src="images/blog-cloud-3d.png" alt="Cloud Migration" class="hover-scale">
-                        </div>
-                        <div class="blog-card-body">
-                            <div class="blog-card-meta"><span class="blog-card-tag">Cloud</span><span>5 min read</span>
-                            </div>
-                            <h3 class="blog-card-title">5 Steps to a Successful Cloud Migration</h3>
-                            <p class="blog-card-excerpt">A practical guide to planning and executing your cloud
-                                migration
-                                with minimal disruption.</p>
-                        </div>
-                    </article>
-                </a>
-
-                <article class="blog-card animate-on-scroll delay-2">
-                    <div class="blog-card-image">
-                        <img src="images/blog-devops-3d.png" alt="DevOps Culture" class="hover-scale">
-                    </div>
-                    <div class="blog-card-body">
-                        <div class="blog-card-meta"><span class="blog-card-tag">DevOps</span><span>7 min read</span>
-                        </div>
-                        <h3 class="blog-card-title">Building a DevOps Culture from the Ground Up</h3>
-                        <p class="blog-card-excerpt">How to foster collaboration and continuous improvement in your
-                            development teams.</p>
-                    </div>
-                </article>
-
-                <article class="blog-card animate-on-scroll delay-3">
-                    <div class="blog-card-image">
-                        <img src="images/blog-security-3d.png" alt="Cybersecurity Trends" class="hover-scale">
-                    </div>
-                    <div class="blog-card-body">
-                        <div class="blog-card-meta"><span class="blog-card-tag">Security</span><span>6 min read</span>
-                        </div>
-                        <h3 class="blog-card-title">Cybersecurity Trends Every CTO Should Know</h3>
-                        <p class="blog-card-excerpt">Stay ahead of threats with these essential security practices for
-                            modern enterprises.</p>
-                    </div>
-                </article>
-
-                <article class="blog-card animate-on-scroll delay-4">
-                    <div class="blog-card-image">
-                        <img src="images/blog-transform-3d.png" alt="Digital Transformation" class="hover-scale">
-                    </div>
-                    <div class="blog-card-body">
-                        <div class="blog-card-meta"><span class="blog-card-tag">Strategy</span><span>8 min read</span>
-                        </div>
-                        <h3 class="blog-card-title">Digital Transformation: Beyond the Buzzword</h3>
-                        <p class="blog-card-excerpt">What true digital transformation means and how to achieve
-                            measurable results.</p>
-                    </div>
-                </article>
-
-                <article class="blog-card animate-on-scroll delay-5">
-                    <div class="blog-card-image">
-                        <img src="images/blog-microservices-3d.png" alt="Microservices Architecture"
-                            class="hover-scale">
-                    </div>
-                    <div class="blog-card-body">
-                        <div class="blog-card-meta"><span class="blog-card-tag">Architecture</span><span>9 min
-                                read</span></div>
-                        <h3 class="blog-card-title">When to Choose Microservices Architecture</h3>
-                        <p class="blog-card-excerpt">A decision framework for choosing between monolithic and
-                            microservices approaches.</p>
-                    </div>
-                </article>
-
-                <article class="blog-card animate-on-scroll delay-6">
-                    <div class="blog-card-image">
-                        <img src="images/blog-data-3d.png" alt="Data Analytics" class="hover-scale">
-                    </div>
-                    <div class="blog-card-body">
-                        <div class="blog-card-meta"><span class="blog-card-tag">Data</span><span>6 min read</span></div>
-                        <h3 class="blog-card-title">Turning Data into Business Intelligence</h3>
-                        <p class="blog-card-excerpt">How to build a data-driven culture that delivers actionable
-                            insights.</p>
-                    </div>
-                </article>
-            </div>
+    <section class="blog-controls section" style="padding-top: 0; padding-bottom: var(--space-4);">
+      <div class="container animate-on-scroll">
+        
+        <!-- Trending Topics -->
+        <div class="trending-section" style="margin-bottom: var(--space-6);">
+          <span class="trending-label">🔥 Trending Topics:</span>
+          <div class="trending-tags">
+            <span>Generative AI</span>
+            <span>Serverless</span>
+            <span>Zero Trust</span>
+            <span>Kubernetes</span>
+          </div>
         </div>
+
+        <!-- Search Articles -->
+        <div class="search-container" style="margin-bottom: var(--space-6); max-width: 100%;">
+          <input type="text" id="blog-search" placeholder="Search Articles..." aria-label="Search articles" />
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="search-icon"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="blog-filters" style="border-bottom: none; margin-bottom: 0; padding-bottom: 0;">
+          <button class="filter-btn active" data-tag="">All</button>
+          <button class="filter-btn" data-tag="ai">AI</button>
+          <button class="filter-btn" data-tag="cloud">Cloud Computing</button>
+          <button class="filter-btn" data-tag="devops">DevOps</button>
+          <button class="filter-btn" data-tag="security">Cybersecurity</button>
+          <button class="filter-btn" data-tag="datascience">Data Science</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="blog-feed-section section" style="padding-top: var(--space-4);">
+      <div class="container">
+        <h2 style="font-size: var(--text-2xl); font-weight: var(--font-bold); margin-bottom: var(--space-6); color: var(--color-neutral-900);">Latest Technology Insights</h2>
+        
+        <div id="blog-container">
+          Loading latest technology insights...
+        </div>
+      </div>
     </section>
 
     <footer class="footer">
         <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <div class="footer-logo">
-                        <img src="images/logo.jpg" alt="BASIXERA Logo" style="height: 32px; border-radius: 4px;">
-                        BASIXERA
-                    </div>
-                    <p class="footer-description">BASIXERA - Logic Over Panic. Transforming businesses with intelligent
-                        solutions.</p>
-                    <div class="footer-social">
-                        <a href="https://facebook.com" class="footer-social-link" aria-label="Facebook">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-facebook">
-                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                            </svg>
-                        </a>
-                        <a href="https://linkedin.com" class="footer-social-link" aria-label="LinkedIn">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-linkedin">
-                                <path
-                                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
-                                </path>
-                                <rect x="2" y="9" width="4" height="12"></rect>
-                                <circle cx="4" cy="4" r="2"></circle>
-                            </svg>
-                        </a>
-                        <a href="https://github.com" class="footer-social-link" aria-label="GitHub">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-github">
-                                <path
-                                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                                </path>
-                            </svg>
-                        </a>
-                        <a href="https://instagram.com" class="footer-social-link" aria-label="Instagram">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="feather feather-instagram">
-                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                            </svg>
-                        </a>
-                    </div>
+          <div class="footer-grid">
+            <div class="footer-brand">
+              <div class="footer-logo">
+                <img
+                  src="images/logo.jpg"
+                  alt="BASIXERA Logo"
+                  style="height: 32px; border-radius: 4px"
+                />
+                BASIXERA
+              </div>
+              <p class="footer-description">
+                BASIXERA - Logic Over Panic. Transforming businesses with
+                intelligent solutions.
+              </p>
+              <div class="footer-social">
+                <div style="display: flex; gap: 1rem">
+                  <a
+                    href="https://www.facebook.com/profile.php?id=61587101409568"
+                    class="footer-social-link"
+                    aria-label="Facebook"
+                    target="_blank"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                      ></path>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://www.instagram.com/basixera?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                    class="footer-social-link"
+                    aria-label="Instagram"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <rect
+                        x="2"
+                        y="2"
+                        width="20"
+                        height="20"
+                        rx="5"
+                        ry="5"
+                      ></rect>
+                      <path
+                        d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                      ></path>
+                      <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                    </svg>
+                  </a>
+                  <a
+                    href="https://www.linkedin.com/in/basixera-private-limited/"
+                    class="footer-social-link"
+                    aria-label="LinkedIn"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                      />
+                      <rect x="2" y="9" width="4" height="12" />
+                      <circle cx="4" cy="4" r="2" />
+                    </svg>
+                  </a>
+                  <a
+                    href="https://github.com/BASIXERA"
+                    class="footer-social-link"
+                    aria-label="GitHub"
+                    target="_blank"
+                  >
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                      />
+                    </svg>
+                  </a>
                 </div>
-                <div>
-                    <h4 class="footer-heading">Services</h4>
-                    <ul class="footer-links">
-                        <li><a href="services.html">All Services</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="footer-heading">Company</h4>
-                    <ul class="footer-links">
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Our Work</a></li>
-                        <li><a href="blog.html">Latest News</a></li>
-                        <li><a href="contact.html">Careers</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="footer-heading">Contact</h4>
-                    <ul class="footer-links">
-                        <li>
-                            <strong>Email:</strong><br>
-                            <a href="mailto:basixera12@gmail.com">basixera12@gmail.com</a>
-                        </li>
-                        <li>
-                            <strong>Phone:</strong><br>
-                            <a href="tel:+919025603385">+91 90256 03385</a>
-                        </li>
-                        <li>
-                            <strong>Address:</strong><br>
-                            72/96, Old Bazzar Street,<br>Tiruttani, Tiruvallur District, Tamil Nadu - 631209
-                        </li>
-                    </ul>
-                </div>
+              </div>
             </div>
-            <div class="footer-bottom">
-                <p class="footer-copyright">&copy; 2026 BASIXERA PRIVATE LIMITED COMPANY.</p>
+
+            <div>
+              <h4 class="footer-heading">Services</h4>
+              <ul class="footer-links">
+                <li>
+                  <a href="services.html#software">Software Development</a>
+                </li>
+                <li><a href="services.html#cloud">Cloud Solutions</a></li>
+                <li><a href="services.html#ai">AI & Machine Learning</a></li>
+                <li><a href="services.html#consulting">IT Consulting</a></li>
+              </ul>
             </div>
+
+            <div>
+              <h4 class="footer-heading">Company</h4>
+              <ul class="footer-links">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="portfolio.html">Our Work</a></li>
+                <li><a href="blog.html">Latest News</a></li>
+                <li><a href="contact.html">Careers</a></li>
+              </ul>
+            </div>
+
+            <div>
+              <h4 class="footer-heading">Contact</h4>
+              <ul class="footer-links">
+                <li>
+                  <strong>Email:</strong><br />
+                  <a href="mailto:basixera12@gmail.com">basixera12@gmail.com</a>
+                </li>
+                <li>
+                  <strong>Phone:</strong><br />
+                  <a href="tel:+919025603385">+91 90256 03385</a>
+                </li>
+                <li>
+                  <strong>Address:</strong><br />
+                  72/96, Old Bazzar Street,<br />Tiruttani, Tiruvallur District,
+                  Tamil Nadu - 631209
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p class="footer-copyright">
+              &copy; 2026 BASIXERA PRIVATE LIMITED COMPANY. All rights reserved.
+            </p>
+            <div class="footer-legal">
+              <a href="privacy-policy.html">Privacy Policy</a>
+              <a href="terms-of-service.html">Terms of Service</a>
+            </div>
+          </div>
         </div>
-    </footer>
+      </footer>
     <script src="js/splash-cursor.js"></script>
     <script src="js/path-animation.js"></script>
     <script src="js/constellation.js"></script>
     <script src="js/main.js"></script>
-</body>
-
+    <script src="js/navbar-dropdown.js"></script>
+    <script src="js/blog-hub.js"></script>
+  </body>
 </html>

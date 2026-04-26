@@ -1,364 +1,671 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Get in touch with BASIXERA. Contact us to discuss your technology needs and start your digital transformation journey.">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Get in touch with BASIXERA. Contact us to discuss your technology needs and start your digital transformation journey."
+    />
     <title>Contact Us | BASIXERA</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="css/design-system.css">
-    <link rel="stylesheet" href="css/components.css">
-    <link rel="stylesheet" href="css/animations.css">
-    <link rel="stylesheet" href="css/footer.css">
-    <link rel="stylesheet" href="css/pages/contact.css">
-</head>
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/design-system.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/pages/contact.css" />
+  </head>
 
-<body>
+  <body>
     <!-- Navigation -->
     <nav class="navbar">
-        <div class="navbar-container">
-            <a href="index.html" class="navbar-logo">
-                <img src="images/logo.jpg" alt="BASIXERA Logo">
-                <div class="brand-text">
-                    <span class="brand-name">BASIXERA</span>
-                    <span class="brand-tagline">Logic Over Panic</span>
-                </div>
-            </a>
-            <button class="navbar-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-            <div class="navbar-menu">
-                <ul class="navbar-nav">
-                    <li><a href="index.html" class="navbar-link">Home</a></li>
-                    <li><a href="about.html" class="navbar-link">About</a></li>
-                    <li><a href="services.html" class="navbar-link">Services</a></li>
-                    <li><a href="technologies.html" class="navbar-link">Technologies</a></li>
-                    <li><a href="portfolio.html" class="navbar-link">Portfolio</a></li>
-                    <li><a href="why-choose-us.html" class="navbar-link">Why Us</a></li>
-                    <li><a href="blog.html" class="navbar-link">Blog</a></li>
-                    <li><a href="contact.html" class="navbar-link active">Contact</a></li>
-                </ul>
-            </div>
+      <div class="navbar-container">
+        <a href="index.html" class="navbar-logo">
+          <img src="images/logo.jpg" alt="BASIXERA Logo" />
+          <div class="brand-text">
+            <span class="brand-name">BASIXERA</span>
+            <span class="brand-tagline">Logic Over Panic</span>
+          </div>
+        </a>
+        <button class="navbar-toggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="navbar-menu">
+          <ul class="navbar-nav">
+            <li><a href="index.html" class="navbar-link">Home</a></li>
+
+            <!-- Company Dropdown -->
+            <li class="navbar-item dropdown">
+              <button class="navbar-link dropdown-toggle">Company</button>
+              <div class="dropdown-menu">
+                <a href="about.html" class="dropdown-item">About</a>
+                <a href="why-choose-us.html" class="dropdown-item">Why Us</a>
+                <a href="team.html" class="dropdown-item">Our Team</a>
+              </div>
+            </li>
+
+            <!-- Services Dropdown -->
+            <li class="navbar-item dropdown">
+              <button class="navbar-link dropdown-toggle">Services</button>
+              <div class="dropdown-menu">
+                <a href="services.html" class="dropdown-item">IT Services</a>
+                <a href="technologies.html" class="dropdown-item"
+                  >Emerging Technologies</a
+                >
+              </div>
+            </li>
+
+            <li>
+              <a href="technologies.html" class="navbar-link">Technologies</a>
+            </li>
+            <li><a href="portfolio.html" class="navbar-link">Portfolio</a></li>
+
+            <!-- Learning Dropdown -->
+            <li class="navbar-item dropdown">
+              <button class="navbar-link dropdown-toggle">Learning</button>
+              <div class="dropdown-menu">
+                <a href="learning-hub.html#workshops" class="dropdown-item"
+                  >Workshops</a
+                >
+                <a href="learning-hub.html#online-courses" class="dropdown-item"
+                  >Courses</a
+                >
+                <a href="internship.html" class="dropdown-item">Internships</a>
+              </div>
+            </li>
+
+            <li><a href="blog.html" class="navbar-link">Blog</a></li>
+            <li>
+              <a href="contact.html" class="navbar-link active">Contact</a>
+            </li>
+          </ul>
         </div>
+      </div>
     </nav>
 
     <section class="contact-hero">
-        <div class="container">
-            <div class="animate-on-scroll">
-                <span class="section-label">Contact Us</span>
-                <h1 class="page-hero-title">Let's Start a Conversation</h1>
-                <p class="page-hero-subtitle">Ready to transform your business? We'd love to hear from you.</p>
-            </div>
+      <div class="container">
+        <div class="animate-on-scroll">
+          <span class="section-label">Contact Us</span>
+          <h1 class="page-hero-title">Let's Start a Conversation</h1>
+          <p class="page-hero-subtitle">
+            Ready to transform your business? We'd love to hear from you.
+          </p>
         </div>
+      </div>
     </section>
 
-    <section class="contact-section section" style="position: relative; overflow: hidden; padding-top: var(--space-8);">
-        <!-- Background Animation -->
-        <div class="hero-scroll-animation"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; opacity: 0.5;">
-            <svg id="contact-path-svg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path class="hero-path" d="M0,100 Q150,0 300,100 T600,100" stroke="var(--color-primary)"
-                    stroke-width="2" opacity="0.3" />
-                <path class="hero-path" d="M0,200 Q150,100 300,200 T600,200" stroke="var(--color-secondary)"
-                    stroke-width="2" opacity="0.3" />
-                <path class="hero-path" d="M0,300 Q150,200 300,300 T600,300" stroke="var(--color-accent)"
-                    stroke-width="2" opacity="0.3" />
-                <path class="hero-path" d="M100,0 C200,150 0,450 100,600" stroke="var(--color-primary-light)"
-                    stroke-width="1.5" opacity="0.2" />
-                <path class="hero-path" d="M500,0 C400,150 600,450 500,600" stroke="var(--color-secondary-light)"
-                    stroke-width="1.5" opacity="0.2" />
-            </svg>
-        </div>
-        <div class="container">
-            <div class="contact-grid">
-                <div class="contact-form-wrapper animate-on-scroll">
-                    <h2 class="contact-form-title">Send Us a Message</h2>
-                    <p class="contact-form-subtitle">Fill out the form below and we'll get back to you within 24 hours.
-                    </p>
+    <section
+      class="contact-section section"
+      style="position: relative; overflow: hidden; padding-top: var(--space-8)"
+    >
+      <!-- Background Animation -->
+      <div
+        class="hero-scroll-animation"
+        style="
+          position: absolute;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          pointer-events: none;
+          z-index: 0;
+          opacity: 0.5;
+        "
+      >
+        <svg
+          id="contact-path-svg"
+          viewBox="0 0 600 600"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            class="hero-path"
+            d="M0,100 Q150,0 300,100 T600,100"
+            stroke="var(--color-primary)"
+            stroke-width="2"
+            opacity="0.3"
+          />
+          <path
+            class="hero-path"
+            d="M0,200 Q150,100 300,200 T600,200"
+            stroke="var(--color-secondary)"
+            stroke-width="2"
+            opacity="0.3"
+          />
+          <path
+            class="hero-path"
+            d="M0,300 Q150,200 300,300 T600,300"
+            stroke="var(--color-accent)"
+            stroke-width="2"
+            opacity="0.3"
+          />
+          <path
+            class="hero-path"
+            d="M100,0 C200,150 0,450 100,600"
+            stroke="var(--color-primary-light)"
+            stroke-width="1.5"
+            opacity="0.2"
+          />
+          <path
+            class="hero-path"
+            d="M500,0 C400,150 600,450 500,600"
+            stroke="var(--color-secondary-light)"
+            stroke-width="1.5"
+            opacity="0.2"
+          />
+        </svg>
+      </div>
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-form-wrapper animate-on-scroll">
+            <h2 class="contact-form-title">Send Us a Message</h2>
+            <p class="contact-form-subtitle">
+              Fill out the form below and we'll get back to you within 24 hours.
+            </p>
 
-                    <!-- Switched to Web3Forms for easier access key generation -->
-                    <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
-                        <input type="hidden" name="access_key" value="d5208267-c1ad-496f-9a66-042008a5b1ef">
-                        <input type="hidden" name="from_name" value="USER">
-                        <input type="hidden" name="subject" value=" Message from BASIXERA Website">
+            <!-- Switched to Web3Forms for easier access key generation -->
+            <form
+              id="contact-form"
+              action="https://api.web3forms.com/submit"
+              method="POST"
+            >
+              <input
+                type="hidden"
+                name="access_key"
+                value="d5208267-c1ad-496f-9a66-042008a5b1ef"
+              />
+              <input type="hidden" name="from_name" value="USER" />
+              <input
+                type="hidden"
+                name="subject"
+                value=" Message from BASIXERA Website"
+              />
 
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="firstName" class="form-label">First Name *</label>
-                                <input type="text" id="firstName" name="firstName" class="form-input" required
-                                    placeholder="John">
-                            </div>
-                            <div class="form-group">
-                                <label for="lastName" class="form-label">Last Name *</label>
-                                <input type="text" id="lastName" name="lastName" class="form-input" required
-                                    placeholder="Doe">
-                            </div>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="email" class="form-label">Email Address *</label>
-                            <input type="email" id="email" name="email" class="form-input" required
-                                placeholder="john@company.com">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="company" class="form-label">Company</label>
-                            <input type="text" id="company" name="company" class="form-input"
-                                placeholder="Your Company">
-                        </div>
-
-                        <div class="form-group">
-                            <label for="service" class="form-label">Service Interested In</label>
-                            <select id="service" name="service" class="form-input">
-                                <option value="">Select a service</option>
-                                <option value="software">Custom Software Development</option>
-                                <option value="cloud">Cloud Infrastructure</option>
-                                <option value="ai">AI & Machine Learning</option>
-                                <option value="consulting">IT Consulting</option>
-                                <option value="other">Other</option>
-                            </select>
-                        </div>
-
-                        <div class="form-group">
-                            <label for="message" class="form-label">Your Message *</label>
-                            <textarea id="message" name="message" class="form-input" required
-                                placeholder="Tell us about your project or question..."
-                                style="margin-bottom: 0.5rem;"></textarea>
-                        </div>
-
-                        <button type="submit" class="btn btn-primary btn-lg" style="width:100%">Send Message</button>
-                    </form>
-
-                    <div class="form-success" id="form-success"
-                        style="display: none; margin-top: 1rem; color: #4ade80; background: rgba(74, 222, 128, 0.1); padding: 1rem; border-radius: 8px;">
-                        <p><strong>Thank you!</strong> Your message has been sent. We'll be in touch soon.</p>
-                    </div>
-
-                    <script>
-                        const form = document.getElementById('contact-form');
-                        const successMessage = document.getElementById('form-success');
-
-                        form.addEventListener('submit', async function (e) {
-                            e.preventDefault();
-                            const formData = new FormData(form);
-                            const button = form.querySelector('button[type="submit"]');
-                            const originalText = button.innerText;
-
-                            button.innerText = 'Sending...';
-                            button.disabled = true;
-
-                            try {
-                                const response = await fetch(form.action, {
-                                    method: 'POST',
-                                    body: formData,
-                                    headers: {
-                                        'Accept': 'application/json'
-                                    }
-                                });
-                                const json = await response.json();
-
-                                if (response.status == 200 && json.success) {
-                                    form.style.display = 'none';
-                                    successMessage.style.display = 'block';
-                                    form.reset();
-                                } else {
-                                    console.log(response);
-                                    alert(json.message || "Oops! There was a problem sending your form");
-                                }
-                            } catch (error) {
-                                console.log(error);
-                                alert("Oops! There was a problem sending your form");
-                            } finally {
-                                button.innerText = originalText;
-                                button.disabled = false;
-                            }
-                        });
-                    </script>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName" class="form-label">First Name *</label>
+                  <input
+                    type="text"
+                    id="firstName"
+                    name="firstName"
+                    class="form-input"
+                    required
+                    placeholder="John"
+                  />
                 </div>
-
-                <div class="contact-info animate-on-scroll delay-2">
-                    <h2 class="contact-info-title">Get in Touch</h2>
-                    <p class="contact-info-text">Have a question or want to discuss a project? Reach out through the
-                        form or contact us directly using the information below.</p>
-
-                    <div class="contact-info-item">
-                        <div class="contact-info-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                                <polyline points="22,6 12,13 2,6" />
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="contact-info-label">Email</div>
-                            <div class="contact-info-value">basixera12@gmail.com</div>
-                        </div>
-                    </div>
-
-                    <div class="contact-info-item">
-                        <div class="contact-info-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path
-                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="contact-info-label">Phone</div>
-                            <div class="contact-info-value">+91 90256 03385</div>
-                        </div>
-                    </div>
-
-                    <div class="contact-info-item">
-                        <div class="contact-info-icon">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                                <circle cx="12" cy="10" r="3" />
-                            </svg>
-                        </div>
-                        <div>
-                            <div class="contact-info-label">Address</div>
-                            <div class="contact-info-value">72/96, Old Bazzar Street,<br>Tiruttani, Tiruvallur District,
-                                Tamil Nadu - 631209</div>
-                        </div>
-                    </div>
-
-                    <div class="contact-social">
-                        <h3 class="contact-social-title">Follow Us</h3>
-                        <div class="contact-social-links">
-                            <a href="https://www.facebook.com/profile.php?id=61587101409568" class="contact-social-link"
-                                aria-label="Facebook" target="_blank">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                                </svg>
-                            </a>
-                            <a href="https://www.instagram.com/basixera?igsh=bWpiZ2R2M2N5Nzdo"
-                                class="contact-social-link" aria-label="Instagram" target="_blank">
-                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                                </svg>
-                            </a>
-                            <a href="https://www.linkedin.com/in/basixera-private-limited-company-77b8423a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                                class="contact-social-link" aria-label="LinkedIn" target="_blank">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path
-                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                                    <rect x="2" y="9" width="4" height="12" />
-                                    <circle cx="4" cy="4" r="2" />
-                                </svg>
-                            </a>
-                            <a href="https://github.com/BASIXERA" class="contact-social-link" aria-label="GitHub"
-                                target="_blank">
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path
-                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
+                <div class="form-group">
+                  <label for="lastName" class="form-label">Last Name *</label>
+                  <input
+                    type="text"
+                    id="lastName"
+                    name="lastName"
+                    class="form-input"
+                    required
+                    placeholder="Doe"
+                  />
                 </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Email Address *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-input"
+                  required
+                  placeholder="john@company.com"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="company" class="form-label">Company</label>
+                <input
+                  type="text"
+                  id="company"
+                  name="company"
+                  class="form-input"
+                  placeholder="Your Company"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="service" class="form-label"
+                  >Service Interested In</label
+                >
+                <select id="service" name="service" class="form-input">
+                  <option value="">Select a service</option>
+                  <option value="software">Custom Software Development</option>
+                  <option value="cloud">Cloud Infrastructure</option>
+                  <option value="ai">AI & Machine Learning</option>
+                  <option value="consulting">IT Consulting</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Your Message *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  class="form-input"
+                  required
+                  placeholder="Tell us about your project or question..."
+                  style="margin-bottom: 0.5rem"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-primary btn-lg"
+                style="width: 100%"
+              >
+                Send Message
+              </button>
+            </form>
+
+            <div
+              class="form-success"
+              id="form-success"
+              style="
+                display: none;
+                margin-top: 1rem;
+                color: #4ade80;
+                background: rgba(74, 222, 128, 0.1);
+                padding: 1rem;
+                border-radius: 8px;
+              "
+            >
+              <p>
+                <strong>Thank you!</strong> Your message has been sent. We'll be
+                in touch soon.
+              </p>
             </div>
+
+            <script>
+              const form = document.getElementById("contact-form");
+              const successMessage = document.getElementById("form-success");
+
+              form.addEventListener("submit", async function (e) {
+                e.preventDefault();
+                const formData = new FormData(form);
+                const button = form.querySelector('button[type="submit"]');
+                const originalText = button.innerText;
+
+                button.innerText = "Sending...";
+                button.disabled = true;
+
+                try {
+                  const response = await fetch(form.action, {
+                    method: "POST",
+                    body: formData,
+                    headers: {
+                      Accept: "application/json",
+                    },
+                  });
+                  const json = await response.json();
+
+                  if (response.status == 200 && json.success) {
+                    form.style.display = "none";
+                    successMessage.style.display = "block";
+                    form.reset();
+                  } else {
+                    console.log(response);
+                    alert(
+                      json.message ||
+                        "Oops! There was a problem sending your form",
+                    );
+                  }
+                } catch (error) {
+                  console.log(error);
+                  alert("Oops! There was a problem sending your form");
+                } finally {
+                  button.innerText = originalText;
+                  button.disabled = false;
+                }
+              });
+            </script>
+          </div>
+
+          <div class="contact-info animate-on-scroll delay-2">
+            <h2 class="contact-info-title">Get in Touch</h2>
+            <p class="contact-info-text">
+              Have a question or want to discuss a project? Reach out through
+              the form or contact us directly using the information below.
+            </p>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                  />
+                  <polyline points="22,6 12,13 2,6" />
+                </svg>
+              </div>
+              <div>
+                <div class="contact-info-label">Email</div>
+                <div class="contact-info-value">basixera12@gmail.com</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                  />
+                </svg>
+              </div>
+              <div>
+                <div class="contact-info-label">Phone</div>
+                <div class="contact-info-value">+91 90256 03385</div>
+              </div>
+            </div>
+
+            <div class="contact-info-item">
+              <div class="contact-info-icon">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                >
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <div>
+                <div class="contact-info-label">Address</div>
+                <div class="contact-info-value">
+                  72/96, Old Bazzar Street,<br />Tiruttani, Tiruvallur District,
+                  Tamil Nadu - 631209
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-social">
+              <h3 class="contact-social-title">Follow Us</h3>
+              <div class="contact-social-links">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61587101409568"
+                  class="contact-social-link"
+                  aria-label="Facebook"
+                  target="_blank"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                    ></path>
+                  </svg>
+                </a>
+                <a
+                  href="https://www.instagram.com/basixera?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="
+                  class="contact-social-link"
+                  aria-label="Instagram"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/basixera-private-limited/"
+                  class="contact-social-link"
+                  aria-label="LinkedIn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </a>
+                <a
+                  href="https://github.com/BASIXERA"
+                  class="contact-social-link"
+                  aria-label="GitHub"
+                  target="_blank"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                    />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
     </section>
 
     <footer class="footer">
-        <div class="container">
-            <div class="footer-grid">
-                <div class="footer-brand">
-                    <div class="footer-logo">
-                        <img src="images/logo.jpg" alt="BASIXERA Logo" style="height: 32px; border-radius: 4px;">
-                        BASIXERA
-                    </div>
-                    <p class="footer-description">BASIXERA - Logic Over Panic. Transforming businesses with intelligent
-                        solutions.</p>
-                    <div class="footer-social">
-                        <h4 class="footer-heading" style="margin-bottom: 1rem; font-size: 1rem;">Follow us</h4>
-                        <div style="display: flex; gap: 1rem;">
-                            <a href="https://www.facebook.com/profile.php?id=61587101409568" class="footer-social-link"
-                                aria-label="Facebook" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-                                </svg>
-                            </a>
-                            <a href="https://www.instagram.com/basixera?igsh=bWpiZ2R2M2N5Nzdo"
-                                class="footer-social-link" aria-label="Instagram" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                                </svg>
-                            </a>
-                            <a href="https://www.linkedin.com/in/basixera-private-limited-company-77b8423a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                                class="footer-social-link" aria-label="LinkedIn" target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-                                    <rect x="2" y="9" width="4" height="12" />
-                                    <circle cx="4" cy="4" r="2" />
-                                </svg>
-                            </a>
-                            <a href="https://github.com/BASIXERA" class="footer-social-link" aria-label="GitHub"
-                                target="_blank">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                                    <path
-                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
-                                </svg>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-                <div>
-                    <h4 class="footer-heading">Services</h4>
-                    <ul class="footer-links">
-                        <li><a href="services.html">All Services</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="footer-heading">Company</h4>
-                    <ul class="footer-links">
-                        <li><a href="about.html">About Us</a></li>
-                        <li><a href="portfolio.html">Our Work</a></li>
-                        <li><a href="blog.html">Latest News</a></li>
-                        <li><a href="contact.html">Careers</a></li>
-                    </ul>
-                </div>
-                <div>
-                    <h4 class="footer-heading">Contact</h4>
-                    <ul class="footer-links">
-                        <li>
-                            <strong>Email:</strong><br>
-                            <a href="mailto:basixera12@gmail.com">basixera12@gmail.com</a>
-                        </li>
-                        <li>
-                            <strong>Phone:</strong><br>
-                            <a href="tel:+919025603385">+91 90256 03385</a>
-                        </li>
-                        <li>
-                            <strong>Address:</strong><br>
-                            72/96, Old Bazzar Street,<br>Tiruttani, Tiruvallur District, Tamil Nadu - 631209
-                        </li>
-                    </ul>
-                </div>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <img
+                src="images/logo.jpg"
+                alt="BASIXERA Logo"
+                style="height: 32px; border-radius: 4px"
+              />
+              BASIXERA
             </div>
-            <div class="footer-bottom">
-                <p class="footer-copyright">&copy; 2026 BASIXERA PRIVATE LIMITED COMPANY.</p>
+            <p class="footer-description">
+              BASIXERA - Logic Over Panic. Transforming businesses with
+              intelligent solutions.
+            </p>
+            <div class="footer-social">
+              <h4
+                class="footer-heading"
+                style="margin-bottom: 1rem; font-size: 1rem"
+              >
+                Follow us
+              </h4>
+              <div style="display: flex; gap: 1rem">
+                <a
+                  href="https://www.facebook.com/profile.php?id=61587101409568"
+                  class="footer-social-link"
+                  aria-label="Facebook"
+                  target="_blank"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+                    ></path>
+                  </svg>
+                </a>
+                <a
+                  href="https://www.instagram.com/basixera?igsh=bWpiZ2R2M2N5Nzdo"
+                  class="footer-social-link"
+                  aria-label="Instagram"
+                  target="_blank"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <rect
+                      x="2"
+                      y="2"
+                      width="20"
+                      height="20"
+                      rx="5"
+                      ry="5"
+                    ></rect>
+                    <path
+                      d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"
+                    ></path>
+                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                  </svg>
+                </a>
+                <a
+                  href="https://www.linkedin.com/in/basixera-private-limited-company-77b8423a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                  class="footer-social-link"
+                  aria-label="LinkedIn"
+                  target="_blank"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+                    />
+                    <rect x="2" y="9" width="4" height="12" />
+                    <circle cx="4" cy="4" r="2" />
+                  </svg>
+                </a>
+                <a
+                  href="https://github.com/BASIXERA"
+                  class="footer-social-link"
+                  aria-label="GitHub"
+                  target="_blank"
+                >
+                  <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                    />
+                  </svg>
+                </a>
+              </div>
             </div>
+          </div>
+          <div>
+            <h4 class="footer-heading">Services</h4>
+            <ul class="footer-links">
+              <li><a href="services.html">All Services</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">Company</h4>
+            <ul class="footer-links">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="portfolio.html">Our Work</a></li>
+              <li><a href="blog.html">Latest News</a></li>
+              <li><a href="contact.html">Careers</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer-heading">Contact</h4>
+            <ul class="footer-links">
+              <li>
+                <strong>Email:</strong><br />
+                <a href="mailto:basixera12@gmail.com">basixera12@gmail.com</a>
+              </li>
+              <li>
+                <strong>Phone:</strong><br />
+                <a href="tel:+919025603385">+91 90256 03385</a>
+              </li>
+              <li>
+                <strong>Address:</strong><br />
+                72/96, Old Bazzar Street,<br />Tiruttani, Tiruvallur District,
+                Tamil Nadu - 631209
+              </li>
+            </ul>
+          </div>
         </div>
+        <div class="footer-bottom">
+          <p class="footer-copyright">
+            &copy; 2026 BASIXERA PRIVATE LIMITED COMPANY.
+          </p>
+        </div>
+      </div>
     </footer>
     <script src="js/splash-cursor.js"></script>
     <script src="js/path-animation.js"></script>
     <script src="js/constellation.js"></script>
     <script src="js/main.js"></script>
-</body>
-
+    <script src="js/navbar-dropdown.js"></script>
+  </body>
 </html>

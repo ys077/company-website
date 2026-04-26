@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy - BASIXERA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/design-system.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/footer.css" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: #fff; color: #374151; }
+
+    /* ── Navbar ── */
+    .navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #e5e7eb;
+      padding: 0 1.5rem;
+    }
+    .navbar-container {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 72px;
+    }
+    .navbar-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .navbar-logo img { height: 36px; border-radius: 6px; }
+    .brand-name { display: block; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 18px; color: #111827; line-height: 1.2; }
+    .brand-tagline { display: block; font-size: 10px; color: #6b7280; letter-spacing: 0.05em; text-transform: uppercase; }
+    .navbar-nav { display: flex; list-style: none; gap: 8px; align-items: center; }
+    .navbar-link { font-size: 14px; font-weight: 500; color: #374151; text-decoration: none; padding: 6px 12px; border-radius: 6px; transition: background 0.2s; background: none; border: none; cursor: pointer; }
+    .navbar-link:hover { background: #f3f4f6; color: #111827; }
+    .navbar-cta { background: #92400e; color: #fff !important; border-radius: 8px; padding: 8px 18px; font-size: 14px; font-weight: 600; text-decoration: none; }
+    .navbar-cta:hover { background: #78350f; }
+
+    /* ── Page Layout ── */
+    .page-wrapper { padding-top: 72px; }
+    .legal-hero {
+      padding: 72px 1.5rem 48px;
+      background: linear-gradient(135deg, #fef9f7 0%, #fff 60%);
+      border-bottom: 1px solid #e5e7eb;
+      text-align: center;
+    }
+    .legal-hero h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(32px, 5vw, 48px);
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 12px;
+    }
+    .legal-hero p { font-size: 16px; color: #6b7280; }
+
+    .legal-body {
+      max-width: 800px; margin: 0 auto;
+      padding: 60px 24px 80px;
+    }
+    .legal-body h2 {
+      font-family: 'Outfit', sans-serif;
+      font-size: 22px; font-weight: 700;
+      color: #111827;
+      margin: 40px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid #92400e;
+      display: inline-block;
+    }
+    .legal-body p { font-size: 16px; line-height: 1.8; color: #374151; margin-bottom: 20px; }
+    .legal-body ul { padding-left: 24px; margin-bottom: 20px; }
+    .legal-body li { font-size: 16px; line-height: 1.8; color: #374151; margin-bottom: 8px; }
+    .legal-body a { color: #92400e; font-weight: 600; }
+
+    /* ── Footer ── */
+    .footer {
+      background: #111827; color: #9ca3af;
+      padding: 56px 1.5rem 24px;
+    }
+    .footer .container { max-width: 1200px; margin: 0 auto; }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1.5fr;
+      gap: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid #374151;
+    }
+    @media (max-width: 768px) {
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .navbar-nav { display: none; }
+    }
+    @media (max-width: 480px) {
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+    .footer-logo { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+    .footer-logo img { height: 30px; border-radius: 4px; }
+    .footer-logo span { font-family: 'Outfit', sans-serif; font-size: 18px; font-weight: 700; color: #fff; }
+    .footer-description { font-size: 14px; line-height: 1.7; margin-bottom: 20px; }
+    .footer-social { display: flex; gap: 12px; }
+    .footer-social-link { color: #9ca3af; transition: color 0.2s; }
+    .footer-social-link:hover { color: #f59e0b; }
+    .footer-heading { font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #fff; margin-bottom: 16px; }
+    .footer-links { list-style: none; }
+    .footer-links li { margin-bottom: 10px; }
+    .footer-links a { font-size: 14px; color: #9ca3af; text-decoration: none; transition: color 0.2s; }
+    .footer-links a:hover { color: #f59e0b; }
+    .footer-bottom {
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 12px;
+      padding-top: 24px;
+    }
+    .footer-copyright { font-size: 13px; }
+    .footer-legal { display: flex; gap: 20px; }
+    .footer-legal a { font-size: 13px; color: #9ca3af; text-decoration: none; }
+    .footer-legal a:hover { color: #f59e0b; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="index.html" class="navbar-logo">
+        <img src="images/logo.jpg" alt="BASIXERA Logo" />
+        <div>
+          <span class="brand-name">BASIXERA</span>
+          <span class="brand-tagline">Logic Over Panic</span>
+        </div>
+      </a>
+      <ul class="navbar-nav">
+        <li><a href="index.html" class="navbar-link">Home</a></li>
+        <li><a href="about.html" class="navbar-link">Company</a></li>
+        <li><a href="services.html" class="navbar-link">Services</a></li>
+        <li><a href="technologies.html" class="navbar-link">Technologies</a></li>
+        <li><a href="portfolio.html" class="navbar-link">Portfolio</a></li>
+        <li><a href="learning-hub.html" class="navbar-link">Learning</a></li>
+        <li><a href="blog.html" class="navbar-link">Blog</a></li>
+      </ul>
+      <a href="contact.html" class="navbar-cta">Contact</a>
+    </div>
+  </nav>
+
+  <div class="page-wrapper">
+
+    <div class="legal-hero">
+      <h1>Privacy Policy</h1>
+      <p>Last Updated: April 2026</p>
+    </div>
+    <div class="legal-body">
+      <h2>Introduction</h2>
+      <p>At Basixera, we respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, safeguard, and disclose the data you provide when visiting our website or using our technology services, including software development, AI solutions, consulting, and educational programs.</p>
+
+      <h2>Information We Collect</h2>
+      <p>We may collect personal details when you interact with our website, such as when you fill out contact forms, apply for an internship, or inquire about our services. The information we collect may include:</p>
+      <ul>
+        <li>Full name and contact details (email address, phone number).</li>
+        <li>Company details and business requirements.</li>
+        <li>Data submitted through forms (e.g., resumes, workshop registrations).</li>
+        <li>Automatically collected usage data such as IP address and browser type.</li>
+      </ul>
+
+      <h2>How We Use Information</h2>
+      <p>The information we collect is strictly used to enhance your experience with Basixera. We use your data to:</p>
+      <ul>
+        <li>Respond promptly to your inquiries and service requests.</li>
+        <li>Provide and improve our technology services, consulting, and training programs.</li>
+        <li>Communicate important updates regarding our offerings.</li>
+        <li>Analyze website performance and optimize user experience.</li>
+      </ul>
+
+      <h2>Cookies and Tracking</h2>
+      <p>Our website may use cookies and similar tracking technologies to improve your browsing experience, analyze site traffic, and understand where our visitors are coming from. You have the option to configure your browser to reject cookies, though some parts of the site may not function optimally without them.</p>
+
+      <h2>Data Security</h2>
+      <p>Basixera takes data security very seriously. We implement appropriate technical, administrative, and physical measures designed to protect your personal information against accidental, unlawful, or unauthorized destruction, loss, alteration, access, disclosure, or use.</p>
+
+      <h2>Third-Party Services</h2>
+      <p>Our website may contain links to external third-party websites or services (e.g., social media platforms or API providers). Basixera is not responsible for the privacy practices, policies, or content of these external websites. We encourage you to review their individual privacy policies.</p>
+
+      <h2>Data Sharing</h2>
+      <p>We respect your confidentiality. Basixera does not sell, trade, or rent your personal identification information to others. We will only share your information when explicitly required by law, to protect our legal rights, or with trusted service providers who assist us in operating our business and website under strict confidentiality agreements.</p>
+
+      <h2>User Rights</h2>
+      <p>You have the right to request access to the personal data we hold about you. Furthermore, you can request that we modify, correct, or delete your personal information at any time. To exercise these rights, please reach out to us using the contact details provided below.</p>
+
+      <h2>Changes to Policy</h2>
+      <p>Basixera reserves the right to update or modify this privacy policy occasionally to reflect changes in our practices or relevant laws. We encourage you to review this page periodically to stay informed about how we protect your data.</p>
+
+      <h2>Contact Information</h2>
+      <p>If you have any questions or concerns regarding this Privacy Policy or how your data is handled, please contact our privacy team at:</p>
+      <p><strong>Email:</strong> <a href="mailto:basixera12@gmail.com">basixera12@gmail.com</a></p>
+    </div>
+
+  </div><!-- /.page-wrapper -->
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <img src="images/logo.jpg" alt="BASIXERA" />
+            <span>BASIXERA</span>
+          </div>
+          <p class="footer-description">BASIXERA - Logic Over Panic. Transforming businesses with intelligent solutions.</p>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/profile.php?id=61587101409568" class="footer-social-link" aria-label="Facebook" target="_blank">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://www.instagram.com/basixera" class="footer-social-link" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/basixera-private-limited/" class="footer-social-link" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://github.com/BASIXERA" class="footer-social-link" aria-label="GitHub" target="_blank">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Services</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#software">Software Development</a></li>
+            <li><a href="services.html#cloud">Cloud Solutions</a></li>
+            <li><a href="services.html#ai">AI & Machine Learning</a></li>
+            <li><a href="services.html#consulting">IT Consulting</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Company</h4>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="portfolio.html">Our Work</a></li>
+            <li><a href="blog.html">Latest News</a></li>
+            <li><a href="contact.html">Careers</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li><strong style="color:#d1d5db;">Email:</strong><br /><a href="mailto:basixera12@gmail.com">basixera12@gmail.com</a></li>
+            <li><strong style="color:#d1d5db;">Phone:</strong><br /><a href="tel:+919025603385">+91 90256 03385</a></li>
+            <li><strong style="color:#d1d5db;">Address:</strong><br />72/96, Old Bazzar Street,<br />Tiruttani, Tiruvallur District,<br />Tamil Nadu - 631209</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 BASIXERA PRIVATE LIMITED COMPANY. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <a href="terms-of-service.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/navbar-dropdown.js"></script>
+</body>
+</html>
