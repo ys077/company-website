@@ -96,7 +96,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 120px;
+  height: 90px;
   /* Slightly taller for larger logo */
   max-width: var(--container-xl);
   margin: 0 auto;
@@ -112,7 +112,7 @@
 }
 
 .navbar-logo img {
-  height: 100px;
+  height: 60px;
   /* Larger logo */
   width: auto;
   user-select: none;
