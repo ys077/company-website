@@ -3,7 +3,7 @@
    ============================================ */
 
 .case-study-hero {
-  padding-top: 110px;
+  padding-top: 80px;
   padding-bottom: var(--space-12);
   background: var(--gradient-hero);
   text-align: center;
