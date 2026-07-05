@@ -1,5 +1,5 @@
 /* ============================================
-   DESIGN SYSTEM - Mineral Earth Theme
+   DESIGN SYSTEM - Pastel Wireframe Theme
    IT Services Company Website
    ============================================ */
 
@@ -7,33 +7,40 @@
    CSS CUSTOM PROPERTIES (Design Tokens)
    ---------------------------------------- */
 :root {
-  /* Primary Colors - Terracotta Family */
-  --color-primary: #c4654a;
-  --color-primary-light: #e8a090;
-  --color-primary-dark: #8b4332;
-  --color-primary-hover: #d4755a;
+  /* Primary Colors - Dark Charcoal (buttons, headings) */
+  --color-primary: #2d2d2d;
+  --color-primary-light: #4a4a4a;
+  --color-primary-dark: #1a1a1a;
+  --color-primary-hover: #3d3d3d;
 
-  /* Secondary Colors - Sage Family */
-  --color-secondary: #7a8b6e;
-  --color-secondary-light: #a4b396;
-  --color-secondary-dark: #5a6b4e;
+  /* Secondary Colors - Soft Lavender */
+  --color-secondary: #c8bfe8;
+  --color-secondary-light: #ddd6f0;
+  --color-secondary-dark: #9b8fd0;
 
-  /* Accent Colors - Deep Teal */
-  --color-accent: #3d6b6b;
-  --color-accent-light: #5a8a8a;
-  --color-accent-dark: #2d5555;
+  /* Accent Colors - Periwinkle Blue */
+  --color-accent: #a8b8e8;
+  --color-accent-light: #c4d0f0;
+  --color-accent-dark: #7a90d0;
 
-  /* Neutral Colors - Warm Stone */
+  /* Neutral Colors - Clean Whites & Greys */
   --color-neutral-900: #2d2d2d;
   --color-neutral-800: #3d3d3d;
-  --color-neutral-700: #5a5a5a;
+  --color-neutral-700: #555555;
   --color-neutral-600: #6a6a6a;
-  --color-neutral-500: #7a7a7a;
-  --color-neutral-400: #9a9a9a;
-  --color-neutral-300: #bababa;
-  --color-neutral-200: #dadad8;
-  --color-neutral-100: #f7f5f2;
-  --color-neutral-50: #fffdf9;
+  --color-neutral-500: #8a8a8a;
+  --color-neutral-400: #aaaaaa;
+  --color-neutral-300: #cccccc;
+  --color-neutral-200: #e8e8e8;
+  --color-neutral-100: #f5f5f5;
+  --color-neutral-50: #ffffff;
+
+  /* Pastel Palette */
+  --color-cream: #faf5eb;
+  --color-lavender: #ddd6f0;
+  --color-periwinkle: #c8d4f8;
+  --color-light-blue: #dbe5ff;
+  --color-section-bg: #eef2fa;
 
   /* Semantic Colors */
   --color-success: #5a8b6e;
@@ -41,32 +48,39 @@
   --color-error: #c45a5a;
   --color-info: #5a7a8b;
 
-  /* Gradients */
+  /* Gradients - Soft pastel blends */
   --gradient-primary: linear-gradient(
     135deg,
     var(--color-primary) 0%,
     var(--color-primary-dark) 100%
   );
-  --gradient-secondary: linear-gradient(
-    135deg,
-    var(--color-secondary) 0%,
-    var(--color-accent) 100%
-  );
   --gradient-hero: linear-gradient(
+    135deg,
+    #faf5eb 0%,
+    #ece4f8 40%,
+    #c8d4f8 100%
+  );
+  --gradient-decorative-1: linear-gradient(
     160deg,
-    var(--color-neutral-50) 0%,
-    var(--color-neutral-100) 50%,
-    var(--color-secondary-light) 100%
+    #c8d4f8 0%,
+    #ddd6f0 50%,
+    #faf5eb 100%
+  );
+  --gradient-decorative-2: linear-gradient(
+    200deg,
+    #faf5eb 0%,
+    #ddd6f0 60%,
+    #c8d4f8 100%
   );
   --gradient-card: linear-gradient(
     180deg,
-    var(--color-neutral-50) 0%,
-    var(--color-neutral-100) 100%
+    #ffffff 0%,
+    #f8f8f8 100%
   );
-  --gradient-overlay: linear-gradient(
+  --gradient-section: linear-gradient(
     180deg,
-    rgba(45, 45, 45, 0) 0%,
-    rgba(45, 45, 45, 0.9) 100%
+    var(--color-section-bg) 0%,
+    #e4ecff 100%
   );
 
   /* Typography */
@@ -121,20 +135,16 @@
   --radius-2xl: 1.5rem;
   --radius-full: 9999px;
 
-  /* Shadows */
-  --shadow-sm: 0 1px 2px rgba(45, 45, 45, 0.05);
-  --shadow-md:
-    0 4px 6px -1px rgba(45, 45, 45, 0.08), 0 2px 4px -1px rgba(45, 45, 45, 0.04);
-  --shadow-lg:
-    0 10px 15px -3px rgba(45, 45, 45, 0.1),
-    0 4px 6px -2px rgba(45, 45, 45, 0.05);
-  --shadow-xl:
-    0 20px 25px -5px rgba(45, 45, 45, 0.1),
-    0 10px 10px -5px rgba(45, 45, 45, 0.04);
-  --shadow-2xl: 0 25px 50px -12px rgba(45, 45, 45, 0.25);
-  --shadow-inner: inset 0 2px 4px 0 rgba(45, 45, 45, 0.06);
-  --shadow-primary: 0 4px 14px rgba(196, 101, 74, 0.3);
-  --shadow-card: 0 4px 20px rgba(45, 45, 45, 0.08);
+  /* Shadows - Softer, minimal */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 16px 40px rgba(0, 0, 0, 0.1);
+  --shadow-2xl: 0 24px 50px rgba(0, 0, 0, 0.12);
+  --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.04);
+  --shadow-primary: 0 4px 14px rgba(45, 45, 45, 0.15);
+  --shadow-card: 0 2px 16px rgba(0, 0, 0, 0.05);
+  --shadow-pastel: 0 8px 32px rgba(168, 184, 232, 0.2);
 
   /* Transitions */
   --transition-fast: 150ms ease;
@@ -198,7 +208,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-heading);
-  font-weight: var(--font-semibold);
+  font-weight: var(--font-medium);
   line-height: var(--leading-tight);
   color: var(--color-neutral-900);
   margin-bottom: var(--space-4);
@@ -206,12 +216,13 @@ h6 {
 
 h1 {
   font-size: var(--text-5xl);
-  font-weight: var(--font-bold);
+  font-weight: var(--font-medium);
   letter-spacing: -0.02em;
 }
 
 h2 {
   font-size: var(--text-4xl);
+  font-weight: var(--font-medium);
   letter-spacing: -0.01em;
 }
 
@@ -259,7 +270,7 @@ p {
 }
 
 .text-accent {
-  color: var(--color-accent);
+  color: var(--color-accent-dark);
 }
 
 .text-center {
@@ -267,13 +278,13 @@ p {
 }
 
 a {
-  color: var(--color-accent);
+  color: var(--color-neutral-700);
   text-decoration: none;
   transition: color var(--transition-fast);
 }
 
 a:hover {
-  color: var(--color-accent-light);
+  color: var(--color-primary);
 }
 
 strong {
@@ -302,8 +313,8 @@ strong {
 }
 
 .section {
-  padding-top: var(--space-20);
-  padding-bottom: var(--space-20);
+  padding-top: var(--space-24);
+  padding-bottom: var(--space-24);
 }
 
 .section-sm {
@@ -476,7 +487,7 @@ strong {
   background-color: var(--color-neutral-50);
 }
 .bg-cream {
-  background-color: var(--color-neutral-100);
+  background-color: var(--color-cream);
 }
 .bg-primary {
   background-color: var(--color-primary);
@@ -489,6 +500,9 @@ strong {
 }
 .bg-gradient-hero {
   background: var(--gradient-hero);
+}
+.bg-section {
+  background-color: var(--color-section-bg);
 }
 
 /* Visibility */
@@ -528,7 +542,7 @@ strong {
    FOCUS STATES (Accessibility)
    ---------------------------------------- */
 :focus-visible {
-  outline: 2px solid var(--color-primary);
+  outline: 2px solid var(--color-accent-dark);
   outline-offset: 2px;
 }
 
@@ -536,7 +550,7 @@ strong {
    SELECTION
    ---------------------------------------- */
 ::selection {
-  background-color: var(--color-primary-light);
+  background-color: var(--color-periwinkle);
   color: var(--color-neutral-900);
 }
 
@@ -544,7 +558,7 @@ strong {
    SCROLLBAR (Webkit)
    ---------------------------------------- */
 ::-webkit-scrollbar {
-  width: 10px;
+  width: 8px;
 }
 
 ::-webkit-scrollbar-track {
