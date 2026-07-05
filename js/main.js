@@ -66,13 +66,29 @@ function initMobileNav() { // Mobile Navigation
       document.body.style.overflow = navbarMenu.classList.contains('active') ? 'hidden' : '';
     });
 
-    // Close mobile menu when clicking on a link
-    navbarMenu.querySelectorAll('.navbar-link').forEach(link => {
+    // Handle dropdown toggles on mobile
+    navbarMenu.querySelectorAll('.dropdown-toggle').forEach(toggle => {
+      toggle.addEventListener('click', (e) => {
+        e.preventDefault(); // Prevent default link behavior if it's an <a>
+        const parentItem = toggle.closest('.navbar-item');
+        if (parentItem) {
+          parentItem.classList.toggle('active');
+        }
+      });
+    });
+
+    // Close mobile menu when clicking on a regular link or dropdown item
+    navbarMenu.querySelectorAll('.navbar-link:not(.dropdown-toggle), .dropdown-item').forEach(link => {
       link.addEventListener('click', () => {
         navbarToggle.classList.remove('active');
         navbarMenu.classList.remove('active');
         navbarToggle.setAttribute('aria-expanded', 'false');
         document.body.style.overflow = '';
+        
+        // Also close any open dropdowns
+        document.querySelectorAll('.navbar-item.active').forEach(item => {
+          item.classList.remove('active');
+        });
       });
     });
   }
