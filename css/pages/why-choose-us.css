@@ -1,16 +1,17 @@
 /* ============================================
-   WHY CHOOSE US PAGE STYLES
+   WHY CHOOSE US PAGE STYLES - Pastel Wireframe
    ============================================ */
 
 .why-hero {
-  padding-top: 120px;
-  padding-bottom: var(--space-16);
+  padding-top: 140px;
+  padding-bottom: var(--space-20);
   background: var(--gradient-hero);
   text-align: center;
 }
 
 .differentiators-section {
-  background-color: var(--color-neutral-50);
+  background-color: var(--color-section-bg);
+  padding: var(--space-24) 0;
 }
 
 .differentiator-grid {
@@ -23,15 +24,15 @@
   display: flex;
   gap: var(--space-6);
   padding: var(--space-8);
-  background-color: var(--color-neutral-100);
-  border-radius: var(--radius-xl);
-  border-left: 4px solid var(--color-primary);
+  background-color: var(--color-neutral-50);
+  border: 1px solid var(--color-neutral-200);
   transition: all var(--transition-base);
 }
 
 .differentiator-block:hover {
-  transform: translateX(4px);
+  transform: translateY(-4px);
   box-shadow: var(--shadow-lg);
+  background-color: #fff;
 }
 
 .differentiator-icon {
@@ -41,29 +42,33 @@
   justify-content: center;
   width: 64px;
   height: 64px;
-  background: var(--gradient-primary);
-  border-radius: var(--radius-lg);
-  color: var(--color-neutral-50);
+  background: var(--gradient-decorative-2);
+  border-radius: var(--radius-full);
+  color: var(--color-neutral-800);
 }
 
 .differentiator-icon svg {
-  width: 32px;
-  height: 32px;
+  width: 28px;
+  height: 28px;
 }
 
 .differentiator-title {
-  font-size: var(--text-xl);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-900);
   margin-bottom: var(--space-2);
 }
 
 .differentiator-text {
   color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
   margin-bottom: 0;
 }
 
 /* Metrics */
 .metrics-section {
-  background-color: var(--color-neutral-100);
+  background-color: var(--color-neutral-50);
+  padding: var(--space-24) 0;
 }
 
 .metrics-grid {
@@ -75,32 +80,35 @@
 .metric-card {
   text-align: center;
   padding: var(--space-10);
-  background-color: var(--color-neutral-50);
-  border-radius: var(--radius-xl);
+  background-color: #fff;
+  border: 1px solid var(--color-neutral-200);
   transition: all var(--transition-base);
 }
 
 .metric-card:hover {
   transform: translateY(-4px);
-  box-shadow: var(--shadow-lg);
+  box-shadow: var(--shadow-md);
 }
 
 .metric-value {
   font-family: var(--font-heading);
-  font-size: var(--text-4xl);
-  font-weight: var(--font-bold);
-  color: var(--color-primary);
+  font-size: var(--text-5xl);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-900);
   margin-bottom: var(--space-2);
+  letter-spacing: -0.02em;
 }
 
 .metric-label {
   font-size: var(--text-sm);
-  color: var(--color-neutral-600);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-500);
 }
 
 /* Testimonials */
 .testimonials-section {
-  background-color: var(--color-neutral-50);
+  background-color: var(--color-section-bg);
+  padding: var(--space-24) 0;
 }
 
 .testimonials-grid {
@@ -112,48 +120,48 @@
 }
 
 .testimonial-card {
-  padding: var(--space-8);
-  background: var(--gradient-card);
+  padding: var(--space-12);
+  background: var(--color-neutral-50);
   border: 1px solid var(--color-neutral-200);
-  border-radius: var(--radius-xl);
   width: 100%;
   max-width: 800px;
   text-align: center;
+  position: relative;
 }
 
 .testimonial-quote {
-  font-size: var(--text-lg);
+  font-size: var(--text-xl);
   font-style: italic;
-  color: var(--color-neutral-700);
+  color: var(--color-neutral-800);
   line-height: var(--leading-relaxed);
-  margin-bottom: var(--space-6);
+  margin-bottom: var(--space-8);
   position: relative;
-  padding-left: var(--space-6);
-  padding-right: var(--space-6);
-  border-left: 3px solid var(--color-primary);
 }
 
 .testimonial-author {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: var(--space-4);
+  gap: var(--space-2);
 }
 
 .testimonial-avatar {
-  width: 56px;
-  height: 56px;
+  width: 64px;
+  height: 64px;
   border-radius: var(--radius-full);
-  background-color: var(--color-secondary-light);
+  background: var(--gradient-decorative-1);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: var(--text-xl);
-  font-weight: var(--font-bold);
-  color: var(--color-accent);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-800);
+  margin-bottom: var(--space-2);
 }
 
 .testimonial-name {
-  font-weight: var(--font-semibold);
+  font-weight: var(--font-medium);
+  font-size: var(--text-lg);
   color: var(--color-neutral-900);
 }
 
@@ -164,7 +172,8 @@
 
 /* Certifications */
 .certifications-section {
-  background-color: var(--color-neutral-100);
+  background-color: var(--color-neutral-50);
+  padding: var(--space-24) 0;
 }
 
 .certifications-grid {
@@ -178,15 +187,22 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-3);
-  padding: var(--space-6);
-  background-color: var(--color-neutral-50);
-  border-radius: var(--radius-xl);
-  min-width: 150px;
+  gap: var(--space-4);
+  padding: var(--space-8);
+  background-color: #fff;
+  border: 1px solid var(--color-neutral-200);
+  min-width: 180px;
+  transition: all var(--transition-base);
+}
+
+.certification-badge:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
 }
 
 .certification-icon {
   font-size: 48px;
+  color: var(--color-primary);
 }
 
 .certification-name {
@@ -204,18 +220,10 @@
   .metrics-grid {
     grid-template-columns: repeat(2, 1fr);
   }
-
-  .testimonials-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 @media (max-width: 639px) {
   .metrics-grid {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .why-hero {
-    padding-top: 120px;
   }
 }

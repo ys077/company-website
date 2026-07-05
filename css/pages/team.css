@@ -1,41 +1,52 @@
-/* Team Page Styles */
+/* ============================================
+   TEAM PAGE STYLES - Pastel Wireframe
+   ============================================ */
 
 .page-hero {
-  padding-top: 120px;
-  padding-bottom: 60px;
+  padding-top: 140px;
+  padding-bottom: var(--space-20);
   background: var(--gradient-hero);
   text-align: center;
 }
 
 .page-hero-content {
   max-width: 800px;
-  text-align: center;
   margin: 0 auto;
 }
 
 .page-hero .section-label {
-  margin-bottom: 12px;
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-2) var(--space-4);
+  background-color: rgba(200, 191, 232, 0.2);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-700);
+  margin-bottom: var(--space-6);
+  border: 1px solid rgba(200, 191, 232, 0.3);
 }
 
 .page-hero-title {
-  font-size: 40px;
-  font-weight: 700;
-  color: #000000;
-  margin-bottom: 16px;
-  font-family: "Outfit", sans-serif;
-  line-height: 1.3;
+  font-size: var(--text-5xl);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-6);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
 }
 
 .page-hero-subtitle {
-  font-size: 16px;
-  color: var(--text-secondary, #b0b0b0);
-  max-width: 600px;
+  font-size: var(--text-lg);
+  color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
+  max-width: 650px;
   margin: 0 auto;
-  line-height: 1.6;
 }
 
 .team-section {
-  padding: 80px 0;
+  padding: var(--space-24) 0;
+  background-color: var(--color-neutral-50);
 }
 
 /* CEO Card - Centered Single Card */
@@ -44,16 +55,15 @@
   grid-template-columns: 1fr;
   justify-items: center;
   max-width: 400px;
-  margin: 0 auto 80px;
+  margin: 0 auto var(--space-20);
 }
 
 /* Executive Team - 3 Cards Grid */
 .team-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 40px;
-  margin-top: 60px;
-  margin-bottom: 100px;
+  gap: var(--space-8);
+  margin-bottom: var(--space-24);
 }
 
 /* Specialists Grid - Centered Single Card */
@@ -62,37 +72,28 @@
   grid-template-columns: 1fr;
   justify-items: center;
   max-width: 400px;
-  margin: 60px auto 0;
+  margin: 0 auto;
 }
 
 .team-card {
-  background: linear-gradient(
-    135deg,
-    var(--surface-dark, #1a1a1a) 0%,
-    var(--surface-darker, #0f0f0f) 100%
-  );
-  border: 1px solid var(--border-color, rgba(255, 255, 255, 0.1));
-  border-radius: 12px;
+  background: #fff;
+  border: 1px solid var(--color-neutral-200);
+  border-radius: 0;
   overflow: hidden;
-  transition: all 0.3s ease;
+  transition: all var(--transition-base);
   display: flex;
   flex-direction: column;
 }
 
 .team-card:hover {
-  border-color: var(--accent-color, #00d4ff);
-  box-shadow: 0 8px 32px rgba(0, 212, 255, 0.15);
-  transform: translateY(-8px);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-4px);
 }
 
 .team-card-image-wrapper {
   width: 100%;
   height: 280px;
-  background: linear-gradient(
-    135deg,
-    var(--accent-color, #00d4ff) 0%,
-    var(--accent-purple, #9d4edd) 100%
-  );
+  background: var(--gradient-decorative-1);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -100,27 +101,25 @@
   overflow: hidden;
 }
 
+/* Pastel decorative circle for placeholders */
 .team-card-image-wrapper::before {
   content: "";
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: radial-gradient(
-    circle at 50% 50%,
-    transparent 0%,
-    rgba(0, 0, 0, 0.3) 100%
-  );
-  z-index: 2;
-  pointer-events: none;
+  top: 10%;
+  right: -10%;
+  width: 60%;
+  height: 60%;
+  background: radial-gradient(circle, rgba(255,255,255,0.4) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 1;
 }
 
 .team-card-image-placeholder {
   font-size: 80px;
-  font-weight: 700;
-  color: rgba(255, 255, 255, 0.3);
-  z-index: 0;
+  font-weight: var(--font-bold);
+  color: rgba(255, 255, 255, 0.6);
+  z-index: 2;
+  position: relative;
 }
 
 .team-card-image {
@@ -128,69 +127,59 @@
   height: 100%;
   object-fit: cover;
   display: block;
-  z-index: 1;
+  z-index: 3;
   position: relative;
+  filter: grayscale(10%);
 }
 
 .team-card-content {
-  padding: 30px;
+  padding: var(--space-8);
   flex: 1;
   display: flex;
   flex-direction: column;
 }
 
 .team-card-name {
-  font-size: 20px;
-  font-weight: 600;
-  color: #FFD600;
-  margin-bottom: 8px;
-  font-family: "Outfit", sans-serif;
+  font-size: var(--text-2xl);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-2);
   text-align: center;
 }
 
 .team-card-role {
-  font-size: 14px;
-  color: var(--accent-color, #00d4ff);
-  font-weight: 500;
-  margin-bottom: 16px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+  font-size: var(--text-sm);
+  color: var(--color-primary);
+  font-weight: var(--font-medium);
+  margin-bottom: var(--space-4);
   text-align: center;
 }
 
 .team-card-bio {
-  font-size: 14px;
-  color: var(--text-secondary, #b0b0b0);
-  line-height: 1.6;
+  font-size: var(--text-sm);
+  color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
+  text-align: center;
   flex: 1;
 }
 
 /* Responsive Design */
 @media (max-width: 768px) {
   .team-section {
-    padding: 60px 0;
-  }
-
-  .team-grid-ceo {
-    margin-bottom: 60px;
+    padding: var(--space-16) 0;
   }
 
   .team-grid {
     grid-template-columns: 1fr;
-    gap: 30px;
-    margin-bottom: 80px;
+    gap: var(--space-6);
+    margin-bottom: var(--space-12);
   }
 
-  .specialists-grid {
-    max-width: 100%;
-    margin: 40px auto 0;
+  .team-grid-ceo {
+    margin-bottom: var(--space-12);
   }
 
   .team-card-image-wrapper {
     height: 240px;
-  }
-
-  .team-card-image-placeholder {
-    font-size: 60px;
   }
 }
