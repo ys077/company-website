@@ -66,16 +66,7 @@ function initMobileNav() { // Mobile Navigation
       document.body.style.overflow = navbarMenu.classList.contains('active') ? 'hidden' : '';
     });
 
-    // Handle dropdown toggles on mobile
-    navbarMenu.querySelectorAll('.dropdown-toggle').forEach(toggle => {
-      toggle.addEventListener('click', (e) => {
-        e.preventDefault(); // Prevent default link behavior if it's an <a>
-        const parentItem = toggle.closest('.navbar-item');
-        if (parentItem) {
-          parentItem.classList.toggle('active');
-        }
-      });
-    });
+    // Handle dropdown toggles on mobile (Handled by navbar-dropdown.js to avoid double-toggle)
 
     // Close mobile menu when clicking on a regular link or dropdown item
     navbarMenu.querySelectorAll('.navbar-link:not(.dropdown-toggle), .dropdown-item').forEach(link => {
