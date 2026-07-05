@@ -31,7 +31,7 @@
 }
 
 .hero-content {
-  max-width: 850px;
+  max-width: 950px;
   position: relative;
   text-align: center;
 }
@@ -56,16 +56,29 @@
 }
 
 .hero-title {
-  font-size: var(--text-5xl);
+  font-size: var(--text-4xl);
   font-weight: var(--font-medium);
-  line-height: 1.1;
+  line-height: 1.2;
   margin-bottom: var(--space-6);
   color: var(--color-neutral-900);
   letter-spacing: -0.02em;
 }
 
+.hero-title::after {
+  content: "";
+  display: block;
+  width: 32px;
+  height: 3px;
+  background-color: #FF7B3B;
+  margin: var(--space-6) auto 0;
+  border-radius: 2px;
+}
+
 .hero-title-accent {
-  color: var(--color-neutral-900);
+  background: linear-gradient(90deg, #FF7B3B, #6A35FF);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
 }
 
 .hero-description {
@@ -103,6 +116,65 @@
 /* Hide the canvas */
 .hero-canvas {
   display: none;
+}
+
+/* Custom Buttons for Hero */
+.btn-gradient {
+  background: linear-gradient(90deg, #FF7B3B, #6A35FF);
+  color: white !important;
+  border: none !important;
+  border-radius: 9999px !important;
+}
+
+.btn-gradient:hover {
+  background: linear-gradient(90deg, #e66627, #5925e0);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(106, 53, 255, 0.25);
+}
+
+.btn-white-bg {
+  background-color: white !important;
+  border: 1px solid #d1d5db !important;
+  color: var(--color-neutral-900) !important;
+  border-radius: 9999px !important;
+}
+
+.btn-white-bg:hover {
+  background-color: #f9fafb !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.hero-cta .btn svg {
+  margin-right: 4px;
+}
+
+.hero-cta .btn span {
+  margin-left: 4px;
+}
+
+/* Abstract Decorations for Hero Background */
+.hero::before, .hero::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  width: 50%;
+  height: 250px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 0.6;
+  z-index: 1;
+  display: block;
+}
+
+.hero::before {
+  left: 0;
+  background-image: radial-gradient(circle at bottom left, rgba(255,123,59,0.15) 0%, transparent 60%), radial-gradient(circle at center 80%, rgba(255, 255, 255, 0.3) 0%, transparent 50%);
+}
+
+.hero::after {
+  right: 0;
+  background-image: radial-gradient(circle at bottom right, rgba(106,53,255,0.15) 0%, transparent 60%), radial-gradient(circle at center 80%, rgba(255, 255, 255, 0.3) 0%, transparent 50%);
 }
 
 /* Text Entry Animations */
