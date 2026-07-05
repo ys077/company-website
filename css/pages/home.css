@@ -671,7 +671,7 @@ p.hero-text-animated { animation-delay: 0.4s; }
 @media (max-width: 639px) {
   .hero {
     min-height: auto;
-    padding-top: 120px;
+    padding-top: 90px;
     padding-bottom: var(--space-16);
   }
 

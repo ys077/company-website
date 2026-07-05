@@ -3,8 +3,8 @@
    ============================================ */
 
 .tech-hero {
-  padding-top: 140px;
-  padding-bottom: var(--space-20);
+  padding-top: 110px;
+  padding-bottom: var(--space-10);
   background: var(--gradient-hero);
   text-align: center;
 }
@@ -92,6 +92,6 @@
   }
 
   .tech-hero {
-    padding-top: 120px;
+    padding-top: 90px;
   }
 }
