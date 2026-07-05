@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -19,6 +19,8 @@
     <link rel="stylesheet" href="css/animations.css" />
     <link rel="stylesheet" href="css/footer.css" />
     <link rel="stylesheet" href="css/pages/case-study.css" />
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
   </head>
 
   <body>
@@ -151,16 +153,16 @@
         <h2 class="cs-section-title">Technology Stack</h2>
         <div class="cs-tech-stack">
           <div class="cs-tech-item">
-            <span>âš›ï¸</span> React
+            <span><i data-lucide="settings"></i></span> React
           </div>
           <div class="cs-tech-item">
-            <span>ðŸŸ¢</span> Node.js
+            <span><i data-lucide="hexagon"></i></span> Node.js
           </div>
           <div class="cs-tech-item">
-            <span>ðŸ˜</span> PostgreSQL
+            <span><i data-lucide="database"></i></span> PostgreSQL
           </div>
           <div class="cs-tech-item">
-            <span>â˜ï¸</span> AWS
+            <span><i data-lucide="cloud"></i></span> AWS
           </div>
         </div>
       </section>
@@ -335,5 +337,8 @@
     <script src="js/constellation.js"></script>
     <script src="js/main.js"></script>
     <script src="js/navbar-dropdown.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
   </body>
 </html>

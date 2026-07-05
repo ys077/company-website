@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -19,6 +19,8 @@
     <link rel="stylesheet" href="css/animations.css" />
     <link rel="stylesheet" href="css/footer.css" />
     <link rel="stylesheet" href="css/pages/blog.css" />
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
   </head>
 
   <body>
@@ -108,7 +110,7 @@
         
         <!-- Trending Topics -->
         <div class="trending-section" style="margin-bottom: var(--space-6);">
-          <span class="trending-label">ðŸ”¥ Trending Topics:</span>
+          <span class="trending-label"><i data-lucide="flame"></i> Trending Topics:</span>
           <div class="trending-tags">
             <span>Generative AI</span>
             <span>Serverless</span>
@@ -252,5 +254,8 @@
     <script src="js/main.js"></script>
     <script src="js/navbar-dropdown.js"></script>
     <script src="js/blog-hub.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
   </body>
 </html>
