@@ -247,6 +247,9 @@
     padding: var(--space-6);
     transform: translateX(100%);
     transition: transform var(--transition-base);
+    box-shadow: -5px 0 15px rgba(0, 0, 0, 0.05);
+    border-top: 1px solid var(--color-neutral-200);
+    overflow-y: auto;
   }
 
   .navbar-menu.active {
@@ -363,7 +366,14 @@
 @media (max-width: 1023px) {
   .dropdown-toggle {
     width: 100%;
+    display: flex;
     justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+  }
+  
+  .dropdown-toggle::after {
+    margin-left: auto;
   }
   
   .dropdown-menu {
