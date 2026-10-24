@@ -32,16 +32,21 @@
   font-weight: var(--font-medium);
   color: var(--color-neutral-900);
   margin-bottom: var(--space-6);
-  line-height: 1.1;
+  line-height: 1.15;
   letter-spacing: -0.02em;
+  text-wrap: balance;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .page-hero-subtitle {
   font-size: var(--text-lg);
   color: var(--color-neutral-600);
   line-height: var(--leading-relaxed);
-  max-width: 650px;
+  max-width: 680px;
   margin: 0 auto;
+  text-wrap: pretty;
 }
 
 /* Services Grid Section */
@@ -73,7 +78,7 @@
 /* Services Grid */
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
   gap: var(--space-8);
   margin-top: var(--space-10);
 }
@@ -121,11 +126,12 @@
 
 /* Service Card Title */
 .service-card-title {
-  font-size: var(--text-2xl);
+  font-size: var(--text-xl);
   font-weight: var(--font-medium);
   color: var(--color-neutral-900);
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-3);
   line-height: 1.3;
+  text-wrap: balance;
 }
 
 /* Service Card Description */
@@ -133,8 +139,9 @@
   font-size: var(--text-base);
   color: var(--color-neutral-600);
   line-height: var(--leading-relaxed);
-  margin-bottom: var(--space-8);
+  margin-bottom: var(--space-6);
   flex: 1;
+  text-wrap: pretty;
 }
 
 /* Service Card Link */

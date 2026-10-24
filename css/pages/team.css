@@ -32,16 +32,21 @@
   font-weight: var(--font-medium);
   color: var(--color-neutral-900);
   margin-bottom: var(--space-6);
-  line-height: 1.1;
+  line-height: 1.15;
   letter-spacing: -0.02em;
+  text-wrap: balance;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .page-hero-subtitle {
   font-size: var(--text-lg);
   color: var(--color-neutral-600);
   line-height: var(--leading-relaxed);
-  max-width: 650px;
+  max-width: 680px;
   margin: 0 auto;
+  text-wrap: pretty;
 }
 
 .team-section {
@@ -145,6 +150,7 @@
   color: var(--color-neutral-900);
   margin-bottom: var(--space-2);
   text-align: center;
+  text-wrap: balance;
 }
 
 .team-card-role {
@@ -153,6 +159,7 @@
   font-weight: var(--font-medium);
   margin-bottom: var(--space-4);
   text-align: center;
+  text-wrap: balance;
 }
 
 .team-card-bio {
@@ -161,6 +168,7 @@
   line-height: var(--leading-relaxed);
   text-align: center;
   flex: 1;
+  text-wrap: pretty;
 }
 
 /* Responsive Design */
