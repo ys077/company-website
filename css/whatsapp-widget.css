@@ -1,0 +1,508 @@
+/* ==========================================================================
+   BASIXERA TECH — FLOATING WHATSAPP CHAT WIDGET
+   ========================================================================== */
+
+/* 1. Floating Widget Container */
+.wa-widget-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 1000;
+  font-family: var(--font-body, 'Inter', -apple-system, BlinkMacSystemFont, sans-serif);
+}
+
+/* 2. Floating Circular WhatsApp Button */
+.wa-widget-button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #25d366;
+  color: #ffffff;
+  border: 2px solid rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18), 0 2px 6px rgba(37, 211, 102, 0.4);
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease, background-color 0.2s ease;
+  animation: wa-pulse 3s infinite ease-in-out;
+  text-decoration: none;
+  outline: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.wa-widget-button:hover {
+  transform: scale(1.08) translateY(-2px);
+  background-color: #20ba59;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22), 0 4px 12px rgba(37, 211, 102, 0.5);
+}
+
+.wa-widget-button:focus-visible {
+  outline: 3px solid #128c7e;
+  outline-offset: 4px;
+}
+
+.wa-widget-button:active {
+  transform: scale(0.96);
+}
+
+/* Icons inside the button */
+.wa-btn-icon {
+  width: 32px;
+  height: 32px;
+  fill: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease, opacity 0.2s ease;
+}
+
+.wa-btn-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+/* Notification badge indicator */
+.wa-notification-badge {
+  position: absolute;
+  top: 1px;
+  right: 1px;
+  width: 15px;
+  height: 15px;
+  background-color: #ff3b30;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.wa-notification-badge::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border-radius: 50%;
+  border: 2px solid #ff3b30;
+  animation: wa-badge-ping 2s infinite ease-out;
+  opacity: 0.7;
+}
+
+/* Pulse animation */
+@keyframes wa-pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6), 0 4px 16px rgba(0, 0, 0, 0.18);
+  }
+  65% {
+    box-shadow: 0 0 0 14px rgba(37, 211, 102, 0), 0 6px 20px rgba(0, 0, 0, 0.2);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0), 0 4px 16px rgba(0, 0, 0, 0.18);
+  }
+}
+
+@keyframes wa-badge-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  80%, 100% {
+    transform: scale(2);
+    opacity: 0;
+  }
+}
+
+/* 3. Expandable Chat Panel */
+.wa-chat-panel {
+  position: fixed;
+  bottom: 96px;
+  right: 24px;
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  background-color: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 14px 44px rgba(0, 0, 0, 0.16), 0 4px 14px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  z-index: 1001;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(18px) scale(0.96);
+  transform-origin: bottom right;
+  transition: opacity 0.25s ease, transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.25s;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.wa-chat-panel.active {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+}
+
+/* Panel Header */
+.wa-chat-header {
+  background: linear-gradient(135deg, #075e54 0%, #128c7e 100%);
+  color: #ffffff;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.wa-header-profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.wa-avatar-container {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+}
+
+.wa-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background-color: #ffffff;
+  padding: 3px;
+  object-fit: contain;
+  display: block;
+  border: 1.5px solid rgba(255, 255, 255, 0.6);
+}
+
+.wa-status-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 12px;
+  height: 12px;
+  background-color: #25d366;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+}
+
+.wa-header-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.wa-header-name {
+  font-family: var(--font-heading, 'Outfit', sans-serif);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.25;
+  color: #ffffff;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wa-verified-icon {
+  width: 14px;
+  height: 14px;
+  fill: #25d366;
+  display: inline-block;
+}
+
+.wa-header-status {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.85);
+  margin-top: 2px;
+  line-height: 1.2;
+}
+
+.wa-close-btn {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0.85;
+  transition: background-color 0.2s ease, opacity 0.2s ease, transform 0.2s ease;
+  padding: 0;
+}
+
+.wa-close-btn:hover {
+  opacity: 1;
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: rotate(90deg);
+}
+
+.wa-close-btn:focus-visible {
+  outline: 2px solid #ffffff;
+}
+
+.wa-close-btn svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-width: 2.2;
+}
+
+/* Panel Body / Chat Area */
+.wa-chat-body {
+  padding: 18px 16px;
+  background-color: #e5ddd5;
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.4) 0%, transparent 80%),
+    linear-gradient(rgba(229, 221, 213, 0.94), rgba(229, 221, 213, 0.94));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-height: 290px;
+  overflow-y: auto;
+}
+
+/* Encryption / Notice Tag */
+.wa-security-tag {
+  align-self: center;
+  background-color: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(4px);
+  color: #54656f;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 10px;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.wa-security-tag svg {
+  width: 12px;
+  height: 12px;
+  stroke: currentColor;
+  flex-shrink: 0;
+}
+
+/* Message Bubble */
+.wa-message-bubble {
+  align-self: flex-start;
+  background-color: #ffffff;
+  padding: 10px 14px 8px;
+  border-radius: 0 12px 12px 12px;
+  max-width: 88%;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.wa-message-author {
+  font-size: 11px;
+  font-weight: 600;
+  color: #128c7e;
+  margin-bottom: 3px;
+  display: block;
+}
+
+.wa-message-text {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #111b21;
+  margin: 0 0 4px 0;
+  word-break: break-word;
+}
+
+.wa-message-meta {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+}
+
+.wa-message-time {
+  font-size: 10px;
+  color: #8696a0;
+}
+
+.wa-message-status {
+  width: 14px;
+  height: 14px;
+  color: #53bdeb;
+  display: inline-flex;
+}
+
+.wa-message-status svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Quick Response Chips */
+.wa-quick-prompts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.wa-chip-btn {
+  background-color: #ffffff;
+  border: 1px solid rgba(18, 140, 126, 0.3);
+  color: #075e54;
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.wa-chip-btn:hover {
+  background-color: #128c7e;
+  color: #ffffff;
+  border-color: #128c7e;
+}
+
+/* Panel Footer / Input Area */
+.wa-chat-footer {
+  background-color: #f0f2f5;
+  padding: 10px 14px 12px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.wa-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.wa-chat-input {
+  flex: 1;
+  background-color: #ffffff;
+  border: 1px solid #d1d7db;
+  border-radius: 20px;
+  padding: 9px 14px;
+  font-size: 13.5px;
+  font-family: inherit;
+  color: #111b21;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.wa-chat-input:focus {
+  border-color: #25d366;
+  box-shadow: 0 0 0 2px rgba(37, 211, 102, 0.2);
+}
+
+.wa-chat-input.input-shake {
+  animation: wa-input-shake 0.35s ease;
+  border-color: #ff3b30;
+}
+
+@keyframes wa-input-shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-4px); }
+  40%, 80% { transform: translateX(4px); }
+}
+
+.wa-chat-input::placeholder {
+  color: #8696a0;
+}
+
+.wa-send-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: #25d366;
+  color: #ffffff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  padding: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.wa-send-btn:hover {
+  background-color: #20ba59;
+  transform: scale(1.05);
+}
+
+.wa-send-btn:active {
+  transform: scale(0.94);
+}
+
+.wa-send-btn:focus-visible {
+  outline: 2px solid #128c7e;
+  outline-offset: 2px;
+}
+
+.wa-send-btn svg {
+  width: 17px;
+  height: 17px;
+  fill: currentColor;
+  margin-left: 2px;
+}
+
+.wa-footer-caption {
+  font-size: 10.5px;
+  color: #667781;
+  text-align: center;
+  margin-top: 8px;
+  display: block;
+}
+
+/* Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  .wa-widget-button {
+    animation: none;
+    transition: none;
+  }
+  .wa-notification-badge::after {
+    animation: none;
+  }
+  .wa-chat-panel {
+    transition: opacity 0.1s ease;
+  }
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .wa-widget-container {
+    bottom: 18px;
+    right: 18px;
+  }
+
+  .wa-widget-button {
+    width: 54px;
+    height: 54px;
+  }
+
+  .wa-btn-icon {
+    width: 28px;
+    height: 28px;
+  }
+
+  .wa-chat-panel {
+    bottom: 80px;
+    right: 12px;
+    left: 12px;
+    width: auto;
+    max-width: none;
+  }
+
+  .wa-chat-body {
+    max-height: 250px;
+  }
+}
