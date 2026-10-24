@@ -19,69 +19,35 @@
     <link rel="stylesheet" href="css/animations.css" />
     <link rel="stylesheet" href="css/footer.css" />
     <link rel="stylesheet" href="css/pages/portfolio.css" />
+    <link rel="stylesheet" href="css/pages/internship.css" />
     <!-- Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
   </head>
 
   <body>
-    <!-- Navigation -->
+        <!-- Navigation -->
     <nav class="navbar">
-        <div class="navbar-container">
-          <a href="index.html" class="navbar-logo">
-            <img src="images/logo.png" alt="BASIXERA Logo" />
-          </a>
-          <button class="navbar-toggle" aria-label="Toggle menu">
-            <span></span><span></span><span></span>
-          </button>
-          <div class="navbar-menu">
-            <ul class="navbar-nav">
-              <li><a href="index.html" class="navbar-link active">Home</a></li>
-
-              <!-- Company Dropdown -->
-              <li class="navbar-item dropdown">
-                <button class="navbar-link dropdown-toggle">Company</button>
-                <div class="dropdown-menu">
-                  <a href="about.html" class="dropdown-item">About</a>
-                  <a href="why-choose-us.html" class="dropdown-item">Why Us</a>
-                  <a href="team.html" class="dropdown-item">Our Team</a>
-                </div>
-              </li>
-
-              <li><a href="services.html" class="navbar-link">Services</a></li>
-
-              <li>
-                <a href="technologies.html" class="navbar-link">Technologies</a>
-              </li>
-              <li>
-                <a href="portfolio.html" class="navbar-link">Portfolio</a>
-              </li>
-
-              <!-- Learning Dropdown -->
-              <li class="navbar-item dropdown">
-                <button class="navbar-link dropdown-toggle">Learning</button>
-                <div class="dropdown-menu">
-                  <a href="learning-hub.html#workshops" class="dropdown-item"
-                    >Workshops</a
-                  >
-                  <a
-                    href="learning-hub.html#online-courses"
-                    class="dropdown-item"
-                    >Courses</a
-                  >
-                  <a href="internship.html" class="dropdown-item"
-                    >Internships</a
-                  >
-                </div>
-              </li>
-
-              <li><a href="blog.html" class="navbar-link">Blog</a></li>
-              <li>
-                <a href="contact.html" class="navbar-link">Contact</a>
-              </li>
-            </ul>
+      <div class="navbar-container">
+        <a href="index.html" class="navbar-logo" aria-label="BASIXERA Homepage">
+          <img src="images/logo.png" alt="BASIXERA Logo" />
+        </a>
+        <div class="navbar-menu">
+          <ul class="navbar-nav">
+            <li><a href="index.html" class="navbar-link">Home</a></li>
+            <li><a href="about.html" class="navbar-link">Company</a></li>
+            <li><a href="services.html" class="navbar-link">Services</a></li>
+            <li><a href="portfolio.html" class="navbar-link active">Portfolio</a></li>
+            <li><a href="contact.html" class="navbar-link">Contact</a></li>
+          </ul>
+          <div class="navbar-cta-wrap">
+            <a href="contact.html" class="btn-nav-cta">Let's Talk</a>
           </div>
         </div>
-      </nav>
+        <button class="navbar-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
 
     <section class="portfolio-hero">
       <div class="container">
@@ -96,7 +62,9 @@
       </div>
     </section>
 
-    <section class="portfolio-section section">
+
+
+    <section class="portfolio-section section" id="projects">
       <div class="container">
         <div class="case-panels-container">
           <!-- Healthcare Panel -->
@@ -219,6 +187,213 @@
       </div>
     </section>
 
+    <!-- Learning Hub, Workshops & Courses Section -->
+    <section class="portfolio-extra-section section" id="learning-hub">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-label">Education & Skill Building</span>
+          <h2 class="section-title">Learning Hub, Workshops & Courses</h2>
+          <p class="section-subtitle">
+            Empowering tech enthusiasts, students, and professionals through continuous hands-on learning.
+          </p>
+        </div>
+
+        <div class="portfolio-extra-grid">
+          <!-- Learning Hub -->
+          <div class="portfolio-extra-card animate-on-scroll">
+            <span class="badge">Knowledge Platform</span>
+            <h3 class="portfolio-extra-title">Learning Hub</h3>
+            <p class="portfolio-extra-desc">
+              Centralized platform for interactive technical sessions, skill tracks, and development resources.
+            </p>
+            <a href="learning-hub.html" class="portfolio-extra-link">Explore Learning Hub &rarr;</a>
+          </div>
+
+          <!-- Workshops -->
+          <div class="portfolio-extra-card animate-on-scroll delay-1">
+            <span class="badge">Practical Training</span>
+            <h3 class="portfolio-extra-title">Workshops</h3>
+            <p class="portfolio-extra-desc">
+              Intensive, hands-on workshops covering Cyber Security, Ethical Hacking, Cloud, and system design.
+            </p>
+            <a href="learning-hub.html#workshops" class="portfolio-extra-link">View Workshops &rarr;</a>
+          </div>
+
+          <!-- Courses -->
+          <div class="portfolio-extra-card animate-on-scroll delay-2">
+            <span class="badge">Self-Paced</span>
+            <h3 class="portfolio-extra-title">Courses</h3>
+            <p class="portfolio-extra-desc">
+              Comprehensive courses in UI/UX Design, full-stack development, modern databases, and architecture.
+            </p>
+            <a href="learning-hub.html#online-courses" class="portfolio-extra-link">Browse Courses &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Opportunities Section -->
+    <section class="internship-section section" id="internships" style="border-top: 1px solid var(--color-neutral-200);">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-label">Career Accelerator</span>
+          <h2 class="section-title">Internship Opportunities</h2>
+          <p class="section-subtitle">
+            Gain hands-on experience with industry experts and develop your skills in real-world production projects.
+          </p>
+        </div>
+
+        <div class="internship-grid">
+          <div class="internship-card animate-on-scroll">
+            <div class="internship-card-header">
+              <span class="internship-badge">Web Development</span>
+              <span class="internship-duration">Based on individual</span>
+            </div>
+            <h3 class="internship-title">Web Development Internship</h3>
+            <p class="internship-description">
+              Build modern web applications using React, Node.js, and databases.
+              Work on real projects alongside our experienced developers.
+            </p>
+            <div class="internship-details">
+              <div class="detail-item">
+                <strong>Skills:</strong> React, Node.js, MongoDB, REST APIs
+              </div>
+              <div class="detail-item">
+                <strong>Positions:</strong> unlimited
+              </div>
+            </div>
+            <button
+              class="btn btn-primary apply-now-btn"
+              data-domain="Web Development"
+            >
+              Apply Now
+            </button>
+          </div>
+
+          <div class="internship-card animate-on-scroll delay-1">
+            <div class="internship-card-header">
+              <span class="internship-badge">Data Science & ML</span>
+              <span class="internship-duration">Based on individual</span>
+            </div>
+            <h3 class="internship-title">Data Science Internship</h3>
+            <p class="internship-description">
+              Work on machine learning projects, data analysis, and AI model
+              development. Build intelligent solutions with Python and
+              TensorFlow.
+            </p>
+            <div class="internship-details">
+              <div class="detail-item">
+                <strong>Skills:</strong> Python, TensorFlow, Pandas, Scikit-learn
+              </div>
+              <div class="detail-item">
+                <strong>Positions:</strong> unlimited
+              </div>
+            </div>
+            <button
+              class="btn btn-primary apply-now-btn"
+              data-domain="Data Science"
+            >
+              Apply Now
+            </button>
+          </div>
+
+          <div class="internship-card animate-on-scroll delay-2">
+            <div class="internship-card-header">
+              <span class="internship-badge">UI/UX Design</span>
+              <span class="internship-duration">Based on individual</span>
+            </div>
+            <h3 class="internship-title">UI/UX Design Internship</h3>
+            <p class="internship-description">
+              Design beautiful and intuitive user interfaces. Work with Figma,
+              user research, and create designs for real client projects.
+            </p>
+            <div class="internship-details">
+              <div class="detail-item">
+                <strong>Skills:</strong> Figma, UI Design, UX Research
+              </div>
+              <div class="detail-item">
+                <strong>Positions:</strong> unlimited
+              </div>
+            </div>
+            <button
+              class="btn btn-primary apply-now-btn"
+              data-domain="UI/UX Design"
+            >
+              Apply Now
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Program Benefits Section -->
+    <section class="benefits-section section" style="background-color: var(--color-neutral-50); border-top: 1px solid var(--color-neutral-200);">
+      <div class="container">
+        <div class="section-header animate-on-scroll">
+          <span class="section-label">What You Gain</span>
+          <h2 class="section-title">Program Benefits</h2>
+          <p class="section-subtitle">
+            What you'll gain from our professional internship program
+          </p>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card animate-on-scroll">
+            <div class="benefit-icon"><i data-lucide="briefcase"></i></div>
+            <h3 class="benefit-title">Real Projects</h3>
+            <p class="benefit-text">
+              Work on actual client projects and contribute to production
+              applications.
+            </p>
+          </div>
+
+          <div class="benefit-card animate-on-scroll delay-1">
+            <div class="benefit-icon"><i data-lucide="graduation-cap"></i></div>
+            <h3 class="benefit-title">Expert Mentorship</h3>
+            <p class="benefit-text">
+              Learn from experienced professionals and get personalized
+              guidance.
+            </p>
+          </div>
+
+          <div class="benefit-card animate-on-scroll delay-2">
+            <div class="benefit-icon"><i data-lucide="award"></i></div>
+            <h3 class="benefit-title">Certificate of Completion</h3>
+            <p class="benefit-text">
+              Receive a completion certificate recognized by industry leaders.
+            </p>
+          </div>
+
+          <div class="benefit-card animate-on-scroll delay-1">
+            <div class="benefit-icon"><i data-lucide="book-open"></i></div>
+            <h3 class="benefit-title">Skill Development</h3>
+            <p class="benefit-text">
+              Master in-demand technical skills and industry best practices.
+            </p>
+          </div>
+
+          <div class="benefit-card animate-on-scroll delay-2">
+            <div class="benefit-icon"><i data-lucide="users"></i></div>
+            <h3 class="benefit-title">Networking</h3>
+            <p class="benefit-text">
+              Build connections with professionals and potential future
+              employers.
+            </p>
+          </div>
+
+          <div class="benefit-card animate-on-scroll delay-3">
+            <div class="benefit-icon"><i data-lucide="banknote"></i></div>
+            <h3 class="benefit-title">Competitive Stipend</h3>
+            <p class="benefit-text">
+              Earn a competitive stipend during your internship period.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
     <section class="cta-section section innovative-cta">
       <div class="container">
         <div class="cta-card animate-on-scroll">
@@ -240,94 +415,72 @@
       </div>
     </section>
 
-    <footer class="footer">
+                <!-- Footer -->
+      <footer class="footer">
         <div class="container">
           <div class="footer-grid">
-            <div class="footer-brand">
-              <div class="footer-logo">
-                <img src="images/logo.png" alt="BASIXERA Logo" style="height: 50px; user-select: none; -webkit-user-drag: none;" />
-              </div>
-              <p class="footer-description">
-                BASIXERA - Logic Over Panic. Transforming businesses with
-                intelligent solutions.
+            <!-- 1. Company Branding -->
+            <div class="footer-col footer-col-brand">
+              <a href="index.html" class="footer-logo">
+                <img src="images/logo.png" alt="BASIXERA Logo" style="height: 42px; width: auto; user-select: none; -webkit-user-drag: none;" />
+              </a>
+              <p class="footer-tagline">
+                Logic Over Panic. Transforming businesses with intelligent technology solutions.
               </p>
-              <ul class="footer-links" style="margin-top: var(--space-4)">
-                <li>
-                  <a href="mailto:basixera12@gmail.com">basixera12@gmail.com</a>
-                </li>
-                <li>
-                  <a href="tel:+919025603385">+91 90256 03385</a>
-                </li>
-                <li>
-                  72/96, Old Bazzar Street,<br>Tiruttani, Tiruvallur District,
-                  Tamil Nadu - 631209
-                </li>
-              </ul>
             </div>
 
-            <div>
-              <h4 class="footer-heading">Menu</h4>
+            <!-- 2. Quick Links -->
+            <div class="footer-col footer-col-links">
+              <h4 class="footer-heading">Quick Links</h4>
               <ul class="footer-links">
                 <li><a href="index.html">Home</a></li>
-                <li><a href="about.html">About</a></li>
+                <li><a href="about.html">Company</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="blog.html">Blog</a></li>
                 <li><a href="contact.html">Contact</a></li>
               </ul>
             </div>
 
-            <div>
-              <h4 class="footer-heading">Socials</h4>
-              <ul class="footer-links">
-                <li>
-                  <a href="https://www.facebook.com/profile.php?id=61587101409568" target="_blank" rel="noopener noreferrer">Facebook</a>
-                </li>
-                <li>
-                  <a href="https://www.instagram.com/basixera?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram</a>
-                </li>
-                <li>
-                  <a href="https://www.linkedin.com/in/basixera-private-limited/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                </li>
-                <li>
-                  <a href="https://github.com/BASIXERA" target="_blank" rel="noopener noreferrer">GitHub</a>
-                </li>
-              </ul>
+            <!-- 3. Connect -->
+            <div class="footer-col footer-col-social">
+              <h4 class="footer-heading">Connect</h4>
+              <div class="footer-social">
+                <a href="https://www.facebook.com/profile.php?id=61587101409568" class="footer-social-link social-reveal-item" aria-label="Visit BASIXERA TECH on Facebook" target="_blank" rel="noopener noreferrer">
+                  <svg class="social-facebook-logo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path fill="#fff" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V4a22 22 0 0 0-2.5-.1c-2.5 0-4.2 1.5-4.2 4.2V10H7.4v3h2.7v8h3.4Z"/></svg>
+                </a>
+                <a href="https://www.instagram.com/basixera?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="footer-social-link social-reveal-item" aria-label="Visit BASIXERA TECH on Instagram" target="_blank" rel="noopener noreferrer">
+                  <svg class="social-instagram-logo" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="footer-ig-grad" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ffdc80"/><stop offset=".45" stop-color="#fcaf45"/><stop offset=".7" stop-color="#e1306c"/><stop offset="1" stop-color="#833ab4"/></linearGradient></defs><rect width="24" height="24" rx="7" fill="url(#footer-ig-grad)"/><rect x="5.5" y="5.5" width="13" height="13" rx="3.5" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.1" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="17" cy="7" r="1" fill="#fff"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/basixera-private-limited/" class="footer-social-link social-reveal-item" aria-label="Visit BASIXERA TECH on LinkedIn" target="_blank" rel="noopener noreferrer">
+                  <svg class="social-linkedin-logo" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM3.56 20.45h3.56V9H3.56v11.45Z"/></svg>
+                </a>
+                <a href="https://github.com/BASIXERA" class="footer-social-link social-reveal-item" aria-label="Visit BASIXERA TECH on GitHub" target="_blank" rel="noopener noreferrer">
+                  <svg class="social-github-logo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#181717"/><path fill="#fff" d="M12 4.2a7.8 7.8 0 0 0-2.5 15.2c.4.1.5-.2.5-.4v-1.5c-2 .4-2.4-1-2.4-1-.3-.9-.8-1.1-.8-1.1-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.2 1.8.9 2.2.7.1-.5.3-.9.5-1.1-1.6-.2-3.3-.8-3.3-3.5 0-.8.3-1.4.8-1.9-.1-.2-.3-.9.1-1.9 0 0 .6-.2 2 .7a7 7 0 0 1 3.6 0c1.4-.9 2-.7 2-.7.4 1 .2 1.7.1 1.9.5.5.8 1.1.8 1.9 0 2.7-1.7 3.3-3.3 3.5.3.3.5.8.5 1.5V19c0 .2.1.5.5.4A7.8 7.8 0 0 0 12 4.2Z"/></svg>
+                </a>
+              </div>
             </div>
 
-            <div>
+            <!-- 4. Get in Touch -->
+            <div class="footer-col footer-col-contact">
               <h4 class="footer-heading">Get in Touch</h4>
-              <form class="footer-contact-form" action="mailto:basixera12@gmail.com" method="post" enctype="text/plain">
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); margin-bottom: var(--space-4);">
-                  <div>
-                    <label class="form-label" for="footer-fname">First Name *</label>
-                    <input type="text" id="footer-fname" class="form-input" placeholder="" required />
-                  </div>
-                  <div>
-                    <label class="form-label" for="footer-lname">Last Name *</label>
-                    <input type="text" id="footer-lname" class="form-input" placeholder="" required />
-                  </div>
-                </div>
-                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-4); margin-bottom: var(--space-4);">
-                  <div>
-                    <label class="form-label" for="footer-email">Email *</label>
-                    <input type="email" id="footer-email" class="form-input" placeholder="" required />
-                  </div>
-                  <div>
-                    <label class="form-label" for="footer-phone">Phone</label>
-                    <input type="tel" id="footer-phone" class="form-input" placeholder="" />
-                  </div>
-                </div>
-                <div style="margin-bottom: var(--space-4);">
-                  <label class="form-label" for="footer-subject">Subject</label>
-                  <input type="text" id="footer-subject" class="form-input" placeholder="" />
-                </div>
-                <div style="margin-bottom: var(--space-6);">
-                  <label class="form-label" for="footer-message">Message</label>
-                  <textarea id="footer-message" class="form-input" rows="3" placeholder="" style="min-height: 80px;"></textarea>
-                </div>
-                <button type="submit" class="btn btn-primary">Submit</button>
-              </form>
+              <ul class="footer-contact-info">
+                <li>
+                  <a href="mailto:support@basixera.tech" class="footer-contact-link">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                    <span>support@basixera.tech</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://wa.me/919342239811" target="_blank" rel="noopener noreferrer" class="footer-contact-link">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span>+91 93422 39811</span>
+                  </a>
+                </li>
+                <li class="footer-location">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span>72/96, Old Bazzar Street, Tiruttani, Tamil Nadu - 631209</span>
+                </li>
+              </ul>
             </div>
           </div>
 
@@ -342,10 +495,390 @@
           </div>
         </div>
       </footer>
+    <!-- ==================== INTERNSHIP APPLICATION MODAL ==================== -->
+    <div class="modal-overlay" id="internship-modal">
+      <div class="modal-container">
+        <button
+          class="modal-close"
+          id="modal-close-btn"
+          aria-label="Close form"
+        >
+          &times;
+        </button>
+
+        <!-- Modal Header -->
+        <div class="modal-header">
+          <div class="modal-header-icon">
+            <svg
+              width="28"
+              height="28"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <h2 class="modal-title">Internship Application</h2>
+          <p class="modal-subtitle">
+            Fill out the details below to apply for the BASIXERA Internship
+            Program.
+          </p>
+        </div>
+
+        <!-- Application Form -->
+        <form
+          id="internship-apply-form"
+          action="https://api.web3forms.com/submit"
+          method="POST"
+        >
+          <input
+            type="hidden"
+            name="access_key"
+            value="d5208267-c1ad-496f-9a66-042008a5b1ef"
+          />
+          <input type="hidden" name="from_name" value="Internship Applicant" />
+          <input
+            type="hidden"
+            name="subject"
+            value="New Internship Application - BASIXERA"
+          />
+
+          <!-- Row 1: Full Name & Email -->
+          <div class="modal-form-row">
+            <div class="modal-form-group">
+              <label for="intern-fullname" class="modal-form-label"
+                >Full Name <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="intern-fullname"
+                name="fullName"
+                class="modal-form-input"
+                required
+                placeholder="Enter your full name"
+              />
+            </div>
+            <div class="modal-form-group">
+              <label for="intern-email" class="modal-form-label"
+                >Email Address <span class="required">*</span></label
+              >
+              <input
+                type="email"
+                id="intern-email"
+                name="email"
+                class="modal-form-input"
+                required
+                placeholder="you@example.com"
+              />
+            </div>
+          </div>
+
+          <!-- Row 2: Phone & City -->
+          <div class="modal-form-row">
+            <div class="modal-form-group">
+              <label for="intern-phone" class="modal-form-label"
+                >Phone Number <span class="required">*</span></label
+              >
+              <input
+                type="tel"
+                id="intern-phone"
+                name="phone"
+                class="modal-form-input"
+                required
+                placeholder="+91 XXXXX XXXXX"
+              />
+            </div>
+            <div class="modal-form-group">
+              <label for="intern-city" class="modal-form-label"
+                >City / Location <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="intern-city"
+                name="city"
+                class="modal-form-input"
+                required
+                placeholder="e.g. Chennai, Tamil Nadu"
+              />
+            </div>
+          </div>
+
+          <!-- Row 3: College/Industry & Domain -->
+          <div class="modal-form-row">
+            <div class="modal-form-group">
+              <label for="intern-college" class="modal-form-label"
+                >College / Industry <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="intern-college"
+                name="college"
+                class="modal-form-input"
+                required
+                placeholder="Your college or company name"
+              />
+            </div>
+            <div class="modal-form-group">
+              <label for="intern-domain" class="modal-form-label"
+                >Domain <span class="required">*</span></label
+              >
+              <select
+                id="intern-domain"
+                name="domain"
+                class="modal-form-input"
+                required
+              >
+                <option value="" disabled selected>Select a domain</option>
+                <option value="UI/UX Design">UI/UX Design</option>
+                <option value="Web Development">Web Development</option>
+                <option value="Data Science">Data Science</option>
+                <option value="Full Stack Development">
+                  Full Stack Development
+                </option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Row 4: Internship Type & Year of Study -->
+          <div class="modal-form-row">
+            <div class="modal-form-group">
+              <label for="intern-type" class="modal-form-label"
+                >Internship Type <span class="required">*</span></label
+              >
+              <select
+                id="intern-type"
+                name="internshipType"
+                class="modal-form-input"
+                required
+              >
+                <option value="" disabled selected>Select type</option>
+                <option value="Offline">Offline</option>
+                <option value="Online (Virtual)">Online (Virtual)</option>
+              </select>
+            </div>
+            <div class="modal-form-group">
+              <label for="intern-year" class="modal-form-label"
+                >Year of Study <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="intern-year"
+                name="yearOfStudy"
+                class="modal-form-input"
+                required
+                placeholder="e.g. 2nd Year, Final Year"
+              />
+            </div>
+          </div>
+
+          <!-- Row 5: Technical Skills & Duration -->
+          <div class="modal-form-row">
+            <div class="modal-form-group">
+              <label for="intern-skills" class="modal-form-label"
+                >Technical Skills <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="intern-skills"
+                name="technicalSkills"
+                class="modal-form-input"
+                required
+                placeholder="e.g. HTML, CSS, JavaScript, Python"
+              />
+            </div>
+            <div class="modal-form-group">
+              <label for="intern-duration" class="modal-form-label"
+                >Internship Duration <span class="required">*</span></label
+              >
+              <select
+                id="intern-duration"
+                name="internshipDuration"
+                class="modal-form-input"
+                required
+              >
+                <option value="" disabled selected>Select duration</option>
+                <option value="15 Days">15 Days</option>
+                <option value="1 Month">1 Month</option>
+                <option value="2 Months">2 Months</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Confirmation Checkbox -->
+          <div class="modal-form-group modal-checkbox-group">
+            <label class="modal-checkbox-label">
+              <input
+                type="checkbox"
+                id="intern-confirm"
+                name="confirmation"
+                required
+              />
+              <span class="modal-checkbox-custom"></span>
+              <span class="modal-checkbox-text"
+                >I confirm that the information provided is correct.</span
+              >
+            </label>
+          </div>
+
+          <!-- Submit Button -->
+          <button
+            type="submit"
+            class="btn btn-primary btn-lg modal-submit-btn"
+            id="intern-submit-btn"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+            Submit Application
+          </button>
+        </form>
+
+        <!-- Success Message -->
+        <div class="modal-success" id="modal-success" style="display: none">
+          <div class="modal-success-icon">
+            <svg
+              width="64"
+              height="64"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+              <polyline points="22 4 12 14.01 9 11.01" />
+            </svg>
+          </div>
+          <h3 class="modal-success-title">Application Submitted!</h3>
+          <p class="modal-success-text">
+            Thank you for applying to the BASIXERA Internship Program. Our team
+            will review your profile and contact you soon.
+          </p>
+          <button class="btn btn-primary modal-success-btn" id="modal-success-close">
+            Done
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Internship Modal Script -->
+    <script>
+      (function () {
+        const modal = document.getElementById("internship-modal");
+        const closeBtn = document.getElementById("modal-close-btn");
+        const form = document.getElementById("internship-apply-form");
+        const successPanel = document.getElementById("modal-success");
+        const successCloseBtn = document.getElementById("modal-success-close");
+        const domainSelect = document.getElementById("intern-domain");
+        const submitBtn = document.getElementById("intern-submit-btn");
+
+        if (!modal) return;
+
+        // Open modal
+        document.querySelectorAll(".apply-now-btn").forEach(function (btn) {
+          btn.addEventListener("click", function (e) {
+            e.preventDefault();
+            const domain = btn.getAttribute("data-domain");
+            if (domain && domainSelect) {
+              domainSelect.value = domain;
+            }
+            modal.classList.add("active");
+            document.body.style.overflow = "hidden";
+          });
+        });
+
+        // Close modal
+        function closeModal() {
+          modal.classList.remove("active");
+          document.body.style.overflow = "";
+        }
+
+        if (closeBtn) closeBtn.addEventListener("click", closeModal);
+        if (successCloseBtn) {
+          successCloseBtn.addEventListener("click", function () {
+            closeModal();
+            if (form) {
+              form.style.display = "";
+              form.reset();
+            }
+            if (successPanel) successPanel.style.display = "none";
+          });
+        }
+
+        // Click outside to close
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) {
+            closeModal();
+          }
+        });
+
+        // Escape key to close
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && modal.classList.contains("active")) {
+            closeModal();
+          }
+        });
+
+        // Form Submission
+        if (form) {
+          form.addEventListener("submit", async function (e) {
+            e.preventDefault();
+            const originalText = submitBtn.innerHTML;
+            submitBtn.innerHTML =
+              '<svg class="spinner" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10" opacity="0.25"/><path d="M12 2a10 10 0 0 1 10 10" stroke-linecap="round"/></svg> Submitting...';
+            submitBtn.disabled = true;
+
+            try {
+              const formData = new FormData(form);
+              const response = await fetch(form.action, {
+                method: "POST",
+                body: formData,
+                headers: { Accept: "application/json" },
+              });
+              const json = await response.json();
+
+              if (response.status === 200 && json.success) {
+                form.style.display = "none";
+                successPanel.style.display = "flex";
+              } else {
+                alert(
+                  json.message ||
+                    "Oops! There was a problem submitting your application.",
+                );
+              }
+            } catch (error) {
+              console.error(error);
+              alert(
+                "Oops! There was a problem submitting your application. Please try again.",
+              );
+            } finally {
+              submitBtn.innerHTML = originalText;
+              submitBtn.disabled = false;
+            }
+          });
+        }
+      })();
+    </script>
     <script src="js/path-animation.js"></script>
     <script src="js/constellation.js"></script>
     <script src="js/main.js"></script>
-    <script src="js/navbar-dropdown.js"></script>
+
     <script>
       lucide.createIcons();
     </script>

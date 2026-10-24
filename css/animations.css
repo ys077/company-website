@@ -116,12 +116,20 @@
 }
 
 /* SCROLL-TRIGGERED ANIMATIONS */
+:root {
+  --anim-duration-section: 600ms;
+  --anim-duration-card: 550ms;
+  --anim-easing: cubic-bezier(0.22, 1, 0.36, 1);
+  --anim-translate-y: 20px;
+  --anim-translate-x: 16px;
+}
+
 .animate-on-scroll {
   opacity: 0;
-  transform: translateY(30px);
-  transition:
-    opacity 0.6s ease,
-    transform 0.6s ease;
+  transform: translateY(var(--anim-translate-y));
+  transition: opacity var(--anim-duration-section) var(--anim-easing),
+              transform var(--anim-duration-section) var(--anim-easing);
+  will-change: opacity, transform;
 }
 
 .animate-on-scroll.visible {
@@ -129,10 +137,25 @@
   transform: translateY(0);
 }
 
+/* Fast/Card reveal */
+.animate-card {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity var(--anim-duration-card) var(--anim-easing),
+              transform var(--anim-duration-card) var(--anim-easing);
+  will-change: opacity, transform;
+}
+
+.animate-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 /* Animation Variants */
 .animate-fade {
   opacity: 0;
-  transition: opacity 0.6s ease;
+  transition: opacity var(--anim-duration-section) var(--anim-easing);
+  will-change: opacity;
 }
 
 .animate-fade.visible {
@@ -141,10 +164,10 @@
 
 .animate-scale {
   opacity: 0;
-  transform: scale(0.9);
-  transition:
-    opacity 0.6s ease,
-    transform 0.6s ease;
+  transform: scale(0.96);
+  transition: opacity var(--anim-duration-section) var(--anim-easing),
+              transform var(--anim-duration-section) var(--anim-easing);
+  will-change: opacity, transform;
 }
 
 .animate-scale.visible {
@@ -154,10 +177,10 @@
 
 .animate-left {
   opacity: 0;
-  transform: translateX(-30px);
-  transition:
-    opacity 0.6s ease,
-    transform 0.6s ease;
+  transform: translateX(calc(-1 * var(--anim-translate-x)));
+  transition: opacity var(--anim-duration-section) var(--anim-easing),
+              transform var(--anim-duration-section) var(--anim-easing);
+  will-change: opacity, transform;
 }
 
 .animate-left.visible {
@@ -167,10 +190,10 @@
 
 .animate-right {
   opacity: 0;
-  transform: translateX(30px);
-  transition:
-    opacity 0.6s ease,
-    transform 0.6s ease;
+  transform: translateX(var(--anim-translate-x));
+  transition: opacity var(--anim-duration-section) var(--anim-easing),
+              transform var(--anim-duration-section) var(--anim-easing);
+  will-change: opacity, transform;
 }
 
 .animate-right.visible {
@@ -178,37 +201,63 @@
   transform: translateX(0);
 }
 
-/* STAGGERED DELAYS */
+/* Social icons scroll reveal items */
+.social-reveal-item {
+  opacity: 0;
+  transform: translateY(14px) scale(0.95);
+  transition: opacity 450ms var(--anim-easing),
+              transform 450ms var(--anim-easing);
+  will-change: opacity, transform;
+}
+
+.social-reveal-item.visible,
+.footer-social.visible .social-reveal-item,
+.footer-col.visible .social-reveal-item,
+.footer-col-social.visible .social-reveal-item,
+.contact-social-links.visible .social-reveal-item {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.social-reveal-item.visible:hover {
+  transform: translateY(-3px);
+}
+
+.social-reveal-item.visible:focus-visible {
+  transform: translateY(-2px);
+}
+
+/* STAGGERED DELAYS (100ms intervals) */
 .delay-1 {
-  transition-delay: 0.1s;
+  transition-delay: 100ms;
 }
 
 .delay-2 {
-  transition-delay: 0.2s;
+  transition-delay: 200ms;
 }
 
 .delay-3 {
-  transition-delay: 0.3s;
+  transition-delay: 150ms;
 }
 
 .delay-4 {
-  transition-delay: 0.4s;
+  transition-delay: 200ms;
 }
 
 .delay-5 {
-  transition-delay: 0.5s;
+  transition-delay: 250ms;
 }
 
 .delay-6 {
-  transition-delay: 0.6s;
+  transition-delay: 600ms;
 }
 
 .delay-7 {
-  transition-delay: 0.7s;
+  transition-delay: 700ms;
 }
 
 .delay-8 {
-  transition-delay: 0.8s;
+  transition-delay: 800ms;
 }
 
 /* HOVER TRANSITIONS */
@@ -288,11 +337,37 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+    transition-delay: 0ms !important;
+    scroll-behavior: auto !important;
   }
 
-  .animate-on-scroll {
-    opacity: 1;
-    transform: none;
+  .animate-on-scroll,
+  .animate-card,
+  .animate-fade,
+  .animate-left,
+  .animate-right,
+  .animate-scale,
+  .social-reveal-item,
+  .hero-animated,
+  .hero-text-animated,
+  .hero-cta-animated {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* NO-JS FALLBACK: Ensure content is visible if JS is disabled */
+@media (scripting: none) {
+  .animate-on-scroll,
+  .animate-card,
+  .animate-fade,
+  .animate-left,
+  .animate-right,
+  .animate-scale,
+  .social-reveal-item {
+    opacity: 1 !important;
+    transform: none !important;
   }
 }
 

@@ -1,63 +1,79 @@
-// Navbar Dropdown Functionality
-document.addEventListener("DOMContentLoaded", function () {
-  const dropdowns = document.querySelectorAll(".navbar-item.dropdown");
-  const navbarMenu = document.querySelector(".navbar-menu");
+// Navbar dropdown functionality for mouse, keyboard, and touch input.
+document.addEventListener("DOMContentLoaded", () => {
+  const dropdowns = [...document.querySelectorAll(".navbar-item.dropdown")];
+  const isMobile = () => window.innerWidth <= 768;
 
-  // Handle dropdown toggle on desktop
-  if (window.innerWidth > 768) {
+  const closeDropdown = (dropdown) => {
+    dropdown.classList.remove("active");
+    dropdown.querySelector(".dropdown-toggle")?.setAttribute("aria-expanded", "false");
+  };
+
+  const closeOthers = (current) => {
     dropdowns.forEach((dropdown) => {
-      const toggle = dropdown.querySelector(".dropdown-toggle");
+      if (dropdown !== current) closeDropdown(dropdown);
+    });
+  };
 
-      dropdown.addEventListener("mouseenter", function () {
-        this.classList.add("active");
-      });
+  dropdowns.forEach((dropdown) => {
+    const toggle = dropdown.querySelector(".dropdown-toggle");
+    const items = [...dropdown.querySelectorAll(".dropdown-item")];
+    if (!toggle) return;
 
-      dropdown.addEventListener("mouseleave", function () {
-        this.classList.remove("active");
-      });
+    const open = () => {
+      closeOthers(dropdown);
+      dropdown.classList.add("active");
+      toggle.setAttribute("aria-expanded", "true");
+    };
 
-      // Handle click for mobile
-      toggle.addEventListener("click", function (e) {
-        if (window.innerWidth <= 768) {
-          e.preventDefault();
-          dropdown.classList.toggle("active");
+    toggle.addEventListener("click", (event) => {
+      if (!isMobile()) return;
+      event.preventDefault();
+      if (dropdown.classList.contains("active")) closeDropdown(dropdown);
+      else open();
+    });
+
+    toggle.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowDown" || event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        open();
+        items[0]?.focus();
+      } else if (event.key === "Escape") {
+        closeDropdown(dropdown);
+        toggle.focus();
+      }
+    });
+
+    items.forEach((item, index) => {
+      item.addEventListener("keydown", (event) => {
+        if (event.key === "Escape") {
+          event.preventDefault();
+          closeDropdown(dropdown);
+          toggle.focus();
+        } else if (event.key === "ArrowDown") {
+          event.preventDefault();
+          items[(index + 1) % items.length]?.focus();
+        } else if (event.key === "ArrowUp") {
+          event.preventDefault();
+          items[(index - 1 + items.length) % items.length]?.focus();
         }
       });
     });
-  } else {
-    // Mobile: Handle click to toggle dropdown
-    dropdowns.forEach((dropdown) => {
-      const toggle = dropdown.querySelector(".dropdown-toggle");
 
-      toggle.addEventListener("click", function (e) {
-        e.preventDefault();
-        // Close other dropdowns
-        dropdowns.forEach((d) => {
-          if (d !== dropdown) {
-            d.classList.remove("active");
-          }
-        });
-        dropdown.classList.toggle("active");
-      });
+    dropdown.addEventListener("mouseenter", () => {
+      if (!isMobile()) open();
     });
-  }
-
-  // Close dropdowns when clicking on dropdown items
-  const dropdownItems = document.querySelectorAll(".dropdown-item");
-  dropdownItems.forEach((item) => {
-    item.addEventListener("click", function () {
-      dropdowns.forEach((dropdown) => {
-        dropdown.classList.remove("active");
-      });
+    dropdown.addEventListener("mouseleave", () => {
+      if (!isMobile()) closeDropdown(dropdown);
     });
   });
 
-  // Handle window resize
-  window.addEventListener("resize", function () {
-    if (window.innerWidth > 768) {
-      dropdowns.forEach((dropdown) => {
-        dropdown.classList.remove("active");
-      });
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".navbar-item.dropdown")) {
+      dropdowns.forEach(closeDropdown);
     }
+  });
+
+  window.addEventListener("resize", () => {
+    dropdowns.forEach(closeDropdown);
   });
 });

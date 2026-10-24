@@ -60,13 +60,13 @@
 }
 
 /* Form animations */
-.form-input {
+.contact-form .form-input {
   background: var(--color-neutral-50);
   border: 1px solid var(--color-neutral-300);
   border-radius: 0;
 }
 
-.form-input:focus {
+.contact-form .form-input:focus {
   transform: none;
   border-color: var(--color-primary-dark);
   background: #fff;
@@ -149,25 +149,78 @@
 }
 
 .contact-social-link {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 48px;
-  height: 48px;
-  background-color: var(--color-neutral-100);
+  width: 42px;
+  height: 42px;
+  overflow: hidden;
+  padding: 0;
+  background-color: transparent;
+  border: 0;
   border-radius: var(--radius-full);
+  box-shadow: 0 2px 8px rgba(45, 45, 45, 0.16);
   color: var(--color-neutral-700);
-  transition: all var(--transition-base);
+  transition: transform 220ms var(--anim-easing, cubic-bezier(0.22, 1, 0.36, 1)),
+              box-shadow 220ms var(--anim-easing, cubic-bezier(0.22, 1, 0.36, 1)),
+              outline-color 150ms ease;
+  flex-shrink: 0;
+  position: relative;
+  text-decoration: none;
 }
 
 .contact-social-link:hover {
-  background-color: var(--color-primary-light);
-  color: var(--color-neutral-900);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(45, 45, 45, 0.24);
+  color: var(--color-neutral-700);
+}
+
+.contact-social-link:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 3px;
+  transform: translateY(-2px);
+}
+
+.contact-social-link:active {
+  transform: translateY(-1px) scale(0.98);
 }
 
 .contact-social-link svg {
-  width: 20px;
-  height: 20px;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.contact-social-link .social-linkedin-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 18%;
+  border-radius: 50%;
+  background: #0a66c2;
+  fill: #ffffff;
+}
+
+.contact-social-link .social-facebook-logo,
+.contact-social-link .social-instagram-logo,
+.contact-social-link .social-github-logo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.contact-social-link .social-facebook-logo {
+  background: #1877f2;
+}
+
+@media (max-width: 480px) {
+  .contact-social-link {
+    width: 38px;
+    height: 38px;
+  }
 }
 
 /* Success message */

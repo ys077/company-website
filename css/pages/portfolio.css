@@ -252,3 +252,90 @@
     padding-top: 70px;
   }
 }
+
+/* PORTFOLIO EXTRA SECTIONS (LEARNING, INTERNSHIP, BLOG) */
+.portfolio-extra-section {
+  padding: var(--space-20) 0;
+  border-top: 1px solid var(--color-neutral-200);
+  background-color: #ffffff;
+}
+
+.portfolio-extra-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+}
+
+.portfolio-extra-card {
+  background-color: var(--color-neutral-50);
+  border: 1px solid var(--color-neutral-200);
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-base);
+}
+
+.portfolio-extra-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-neutral-300);
+}
+
+.portfolio-extra-card .badge {
+  align-self: flex-start;
+  margin-bottom: var(--space-2);
+}
+
+.portfolio-extra-title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-900);
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.portfolio-extra-desc {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-6);
+  flex-grow: 1;
+}
+
+.portfolio-extra-link {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  text-decoration: none;
+  transition: transform var(--transition-fast);
+}
+
+.portfolio-extra-link:hover {
+  transform: translateX(4px);
+  color: var(--color-primary-hover);
+}
+
+.portfolio-banner-card {
+  background-color: var(--color-neutral-50);
+  border: 1px solid var(--color-neutral-200);
+  padding: var(--space-10);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+  flex-wrap: wrap;
+}
+
+.portfolio-banner-content {
+  max-width: 650px;
+}
+
+@media (max-width: 1023px) {
+  .portfolio-extra-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}

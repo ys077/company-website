@@ -1,0 +1,144 @@
+/* ============================================
+   LEGAL PAGES STYLES - Privacy Policy & Terms of Service
+   Aligned with BASIXERA Pastel Wireframe Theme
+   ============================================ */
+
+/* PAGE HERO */
+.page-hero {
+  padding-top: 100px;
+  padding-bottom: var(--space-10);
+  background: var(--gradient-hero);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--color-neutral-200);
+}
+
+.page-hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 10;
+  padding: 0 var(--space-4);
+}
+
+.page-hero .section-label {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-2) var(--space-4);
+  background-color: rgba(200, 191, 232, 0.25);
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-700);
+  margin-bottom: var(--space-4);
+  border: 1px solid rgba(200, 191, 232, 0.4);
+}
+
+.page-hero-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-4xl);
+  font-weight: var(--font-bold);
+  color: var(--color-neutral-900);
+  margin-bottom: var(--space-3);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.page-hero-subtitle {
+  font-size: var(--text-base);
+  color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
+}
+
+.legal-section {
+  background-color: var(--color-section-bg, #fbfbfd);
+  padding: var(--space-12) 0 var(--space-24);
+}
+
+.legal-card {
+  background: #ffffff;
+  border: 1px solid var(--color-neutral-200);
+  border-radius: var(--radius-md, 8px);
+  padding: var(--space-12);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+.legal-card h2 {
+  font-family: var(--font-heading);
+  font-size: var(--text-2xl);
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-900);
+  margin-top: var(--space-10);
+  margin-bottom: var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 2px solid rgba(200, 191, 232, 0.4);
+  letter-spacing: -0.01em;
+}
+
+.legal-card h2:first-of-type {
+  margin-top: 0;
+}
+
+.legal-card p {
+  font-size: var(--text-base);
+  color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-4);
+}
+
+.legal-card ul {
+  padding-left: var(--space-6);
+  margin-bottom: var(--space-6);
+}
+
+.legal-card li {
+  font-size: var(--text-base);
+  color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-2);
+}
+
+.legal-card a {
+  color: var(--color-primary);
+  font-weight: var(--font-medium);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition-fast);
+}
+
+.legal-card a:hover {
+  color: var(--color-primary-dark, #4f46e5);
+}
+
+.legal-highlight-box {
+  background: rgba(200, 191, 232, 0.12);
+  border-left: 4px solid var(--color-primary);
+  padding: var(--space-4) var(--space-6);
+  border-radius: 0 var(--radius-sm, 4px) var(--radius-sm, 4px) 0;
+  margin: var(--space-6) 0;
+}
+
+.legal-highlight-box p {
+  margin: 0;
+  color: var(--color-neutral-700);
+  font-size: var(--text-sm);
+}
+
+@media (max-width: 640px) {
+  .legal-section {
+    padding: var(--space-10) 0 var(--space-16);
+  }
+
+  .legal-card {
+    padding: var(--space-6);
+    border-radius: 0;
+  }
+
+  .legal-card h2 {
+    font-size: var(--text-xl);
+    margin-top: var(--space-8);
+  }
+}

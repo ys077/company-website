@@ -707,3 +707,87 @@ p.hero-text-animated { animation-delay: 0.4s; }
     padding: var(--space-8);
   }
 }
+
+/* LEARNING HIGHLIGHTS SECTION */
+.learning-highlights-section {
+  background-color: var(--color-neutral-50);
+  padding: var(--space-24) 0;
+  border-top: 1px solid var(--color-neutral-200);
+}
+
+.learning-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+}
+
+.learning-highlight-card {
+  background-color: #ffffff;
+  border: 1px solid var(--color-neutral-200);
+  padding: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-base);
+}
+
+.learning-highlight-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-neutral-300);
+}
+
+.learning-highlight-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-neutral-100);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+
+.learning-highlight-card .badge {
+  align-self: flex-start;
+  margin-bottom: var(--space-2);
+}
+
+.learning-highlight-title {
+  font-size: var(--text-xl);
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-900);
+  margin-top: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.learning-highlight-desc {
+  font-size: var(--text-sm);
+  color: var(--color-neutral-600);
+  line-height: var(--leading-relaxed);
+  margin-bottom: var(--space-6);
+  flex-grow: 1;
+}
+
+.learning-highlight-link {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--color-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  text-decoration: none;
+  transition: transform var(--transition-fast);
+}
+
+.learning-highlight-link:hover {
+  transform: translateX(4px);
+  color: var(--color-primary-hover);
+}
+
+@media (max-width: 1023px) {
+  .learning-highlights-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
