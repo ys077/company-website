@@ -239,7 +239,17 @@
     function validateField(key) {
       const cfg = fields[key];
       if (!cfg || !cfg.el) return true;
-      const message = cfg.validate(cfg.el.value || '');
+      const rawVal = cfg.el.value || '';
+      let message = cfg.validate(rawVal);
+      if (
+        !message &&
+        key !== 'resume' &&
+        key !== 'declaration' &&
+        window.BasixeraFormSecurity &&
+        window.BasixeraFormSecurity.containsMaliciousMarkup(rawVal)
+      ) {
+        message = 'HTML tags, scripts, or unsafe links are not allowed.';
+      }
       showError(key, message);
       return !message;
     }
@@ -341,6 +351,20 @@
           fields[firstInvalidKey].el.focus();
         }
         return;
+      }
+
+      if (window.BasixeraFormSecurity && resumeInput && resumeInput.files && resumeInput.files[0]) {
+        const resumeSecurityMsg = await window.BasixeraFormSecurity.validateResumeFile(
+          resumeInput.files[0],
+          MAX_RESUME_BYTES
+        );
+        if (resumeSecurityMsg) {
+          showError('resume', resumeSecurityMsg);
+          if (resumeDropzone && typeof resumeDropzone.scrollIntoView === 'function') {
+            resumeDropzone.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+          return;
+        }
       }
 
       const originalBtnText = submitBtn.innerHTML;
