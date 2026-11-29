@@ -28,7 +28,7 @@
 .footer-logo {
   display: inline-flex;
   align-items: center;
-  margin-bottom: var(--space-4);
+  margin-bottom: var(--space-3);
   text-decoration: none;
 }
 
@@ -37,6 +37,28 @@
   width: auto;
   user-select: none;
   -webkit-user-drag: none;
+}
+
+.footer-company-meta {
+  margin-bottom: var(--space-3);
+}
+
+.footer-company-name {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-800);
+  letter-spacing: 0.02em;
+  line-height: 1.4;
+  margin: 0 0 2px 0;
+}
+
+.footer-cin {
+  font-size: 0.76rem;
+  font-weight: var(--font-medium);
+  color: var(--color-neutral-600);
+  letter-spacing: 0.02em;
+  margin: 0;
 }
 
 .footer-tagline {

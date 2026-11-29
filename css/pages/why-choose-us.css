@@ -199,39 +199,85 @@
 }
 
 .certifications-grid {
-  display: flex;
-  justify-content: center;
-  gap: var(--space-8);
-  flex-wrap: wrap;
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: var(--space-6);
+  max-width: 980px;
+  margin: 0 auto;
+  align-items: stretch;
 }
 
 .certification-badge {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: var(--space-4);
-  padding: var(--space-8);
-  background-color: #fff;
+  justify-content: flex-start;
+  gap: var(--space-3);
+  padding: var(--space-8) var(--space-6);
+  background-color: #ffffff;
   border: 1px solid var(--color-neutral-200);
-  min-width: 180px;
-  transition: all var(--transition-base);
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+  height: 100%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .certification-badge:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-sm);
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+  border-color: var(--color-neutral-300);
 }
 
 .certification-icon {
-  font-size: 48px;
-  color: var(--color-primary);
+  height: 96px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: var(--space-2);
+}
+
+.certification-icon img {
+  max-height: 88px;
+  width: auto;
+  object-fit: contain;
 }
 
 .certification-name {
-  font-size: var(--text-sm);
-  font-weight: var(--font-medium);
-  color: var(--color-neutral-700);
+  font-family: var(--font-heading);
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  color: var(--color-neutral-900);
   text-align: center;
+  line-height: 1.3;
+}
+
+.certification-sub {
+  font-size: 0.78rem;
+  color: var(--color-neutral-500);
+  text-align: center;
+  line-height: 1.45;
+  margin: 0;
+}
+
+.certification-cin-pill {
+  display: inline-block;
+  margin-top: auto;
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  background-color: #f3f5fa;
+  border: 1px solid #dfe4ef;
+  font-size: 0.75rem;
+  font-weight: var(--font-semibold);
+  color: #1b365d;
+  letter-spacing: 0.03em;
+}
+
+@media (max-width: 900px) {
+  .certifications-grid {
+    grid-template-columns: 1fr !important;
+    max-width: 420px;
+  }
 }
 
 @media (max-width: 1023px) {

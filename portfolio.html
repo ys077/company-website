@@ -37,6 +37,7 @@
             <li><a href="about.html" class="navbar-link">Company</a></li>
             <li><a href="services.html" class="navbar-link">Services</a></li>
             <li><a href="portfolio.html" class="navbar-link active">Portfolio</a></li>
+            <li><a href="careers.html" class="navbar-link">Careers</a></li>
             <li><a href="contact.html" class="navbar-link">Contact</a></li>
           </ul>
           <div class="navbar-cta-wrap">
@@ -416,6 +417,10 @@
               <a href="index.html" class="footer-logo">
                 <img src="images/logo.png" alt="BASIXERA Logo" style="height: 42px; width: auto; user-select: none; -webkit-user-drag: none;" />
               </a>
+              <div class="footer-company-meta">
+                <p class="footer-company-name">BASIXERA TECH INNOVATIONS PRIVATE LIMITED</p>
+                <p class="footer-cin">CIN: U62012TN2026PTC200767</p>
+              </div>
               <p class="footer-tagline">
                 Logic Over Panic. Transforming businesses with intelligent technology solutions.
               </p>
@@ -429,6 +434,7 @@
                 <li><a href="about.html">Company</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="careers.html">Careers</a></li>
                 <li><a href="contact.html">Contact</a></li>
               </ul>
             </div>
@@ -478,7 +484,7 @@
 
           <div class="footer-bottom">
             <p class="footer-copyright">
-              &copy; 2026 BASIXERA PRIVATE LIMITED COMPANY. All rights reserved.
+              &copy; 2026 BASIXERA TECH INNOVATIONS PRIVATE LIMITED. All rights reserved.
             </p>
             <div class="footer-legal">
               <a href="privacy-policy.html">Privacy Policy</a>
@@ -522,22 +528,25 @@
           </p>
         </div>
 
-        <!-- Application Form -->
+        <!-- Application Form (routed directly to basixera12@gmail.com) -->
         <form
           id="internship-apply-form"
-          action="https://api.web3forms.com/submit"
+          action="https://formsubmit.co/ajax/basixera12@gmail.com"
           method="POST"
         >
           <input
             type="hidden"
-            name="access_key"
-            value="d5208267-c1ad-496f-9a66-042008a5b1ef"
-          />
-          <input type="hidden" name="from_name" value="Internship Applicant" />
-          <input
-            type="hidden"
-            name="subject"
+            name="_subject"
             value="New Internship Application - BASIXERA"
+          />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input
+            type="text"
+            name="_honey"
+            style="display: none"
+            tabindex="-1"
+            autocomplete="off"
           />
 
           <!-- Row 1: Full Name & Email -->
@@ -845,7 +854,10 @@
               });
               const json = await response.json();
 
-              if (response.status === 200 && json.success) {
+              if (
+                response.ok &&
+                (json.success === true || json.success === "true")
+              ) {
                 form.style.display = "none";
                 successPanel.style.display = "flex";
               } else {
