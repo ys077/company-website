@@ -343,6 +343,30 @@
   color: var(--color-primary-hover);
 }
 
+.internship-opportunities-arrow {
+  display: inline-block;
+  margin-left: 0;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity var(--transition-fast), transform var(--transition-fast),
+    margin-left var(--transition-fast);
+}
+
+.internship-opportunities-btn:hover,
+.internship-opportunities-btn:focus-visible {
+  background-color: var(--color-lavender);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+.internship-opportunities-btn:hover .internship-opportunities-arrow,
+.internship-opportunities-btn:focus-visible .internship-opportunities-arrow {
+  margin-left: var(--space-2);
+  opacity: 1;
+  transform: translateX(0);
+}
+
 .portfolio-banner-card {
   background-color: var(--color-neutral-50);
   border: 1px solid var(--color-neutral-200);
