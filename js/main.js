@@ -7,7 +7,77 @@ document.addEventListener('DOMContentLoaded', () => {
   initScrollAnimations();
   initMobileNav();
   initSmoothScroll();
+  initCookieConsent();
 });
+
+function initCookieConsent() {
+  const cookieName = 'basixera_cookie_consent';
+  const existingChoice = getCookieValue(cookieName);
+
+  if (existingChoice === 'accepted' || existingChoice === 'declined') {
+    return;
+  }
+
+  const banner = document.createElement('section');
+  banner.className = 'cookie-consent';
+  banner.setAttribute('role', 'region');
+  banner.setAttribute('aria-label', 'Cookie preferences');
+
+  const message = document.createElement('p');
+  message.className = 'cookie-consent-message';
+  message.textContent = 'We use a cookie to remember your choice. Please accept or decline cookies.';
+
+  const policyLink = document.createElement('a');
+  policyLink.className = 'cookie-consent-link';
+  policyLink.href = 'privacy-policy.html';
+  policyLink.textContent = 'Privacy Policy';
+  message.append(' ', policyLink);
+
+  const actions = document.createElement('div');
+  actions.className = 'cookie-consent-actions';
+
+  const errorMessage = document.createElement('p');
+  errorMessage.className = 'cookie-consent-error';
+  errorMessage.setAttribute('role', 'alert');
+  errorMessage.hidden = true;
+
+  const saveChoice = (choice) => {
+    const secure = window.location.protocol === 'https:' ? '; Secure' : '';
+    document.cookie = `${cookieName}=${choice}; Max-Age=15552000; Path=/; SameSite=Lax${secure}`;
+
+    if (getCookieValue(cookieName) !== choice) {
+      errorMessage.textContent = 'Your choice could not be saved. Please enable cookies in your browser and try again.';
+      errorMessage.hidden = false;
+      return;
+    }
+
+    banner.remove();
+  };
+
+  [
+    { label: 'Decline', choice: 'declined', className: 'cookie-consent-button cookie-consent-button-secondary' },
+    { label: 'Accept', choice: 'accepted', className: 'cookie-consent-button cookie-consent-button-primary' }
+  ].forEach(({ label, choice, className }) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = className;
+    button.textContent = label;
+    button.addEventListener('click', () => saveChoice(choice));
+    actions.appendChild(button);
+  });
+
+  banner.append(message, errorMessage, actions);
+  document.body.appendChild(banner);
+}
+
+function getCookieValue(name) {
+  const cookie = document.cookie
+    .split(';')
+    .map((part) => part.trim())
+    .find((part) => part.startsWith(`${name}=`));
+
+  return cookie ? cookie.slice(name.length + 1) : null;
+}
 
 // Hero Path Animation
 function initHeroPathAnimation() {
